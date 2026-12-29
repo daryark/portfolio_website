@@ -15,7 +15,7 @@ function bindPage() {
   const walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
   while (walker.nextNode()) {
     const node = walker.currentNode;
-    if (!node.parentElement.closest('[translate=no], pre, code, svg, #map, #details, #guide, #count, #filterButton, #localeCode')) {
+    if (!node.parentElement.closest('[translate=no], pre, code, svg, #map, #details, #guide, #count, #filterButton, #localeCode, #motion')) {
       bind(node, 'nodeValue');
     }
   }
@@ -30,6 +30,7 @@ function bindPage() {
     bindings.forEach(update => update());
     setMode(mode);
     if (dialog.open) route(pos);
+    updateDemos();
   }
   function sync() {
     $('language').value = preferences.choice.language;

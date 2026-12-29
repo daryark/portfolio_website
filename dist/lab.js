@@ -5,7 +5,6 @@ if(document.documentElement.classList.contains("lab"))(()=>{
   q('.brand').innerHTML='<span class="chip" aria-hidden="true"><b></b></span><span class="handle">daryark</span>';
   q('.hello').innerHTML='<span translate="no" lang="en">Hello, world!</span> <span>I’m</span>';
   q('h1 span').setAttribute('aria-hidden','true');
-  q('#intro').textContent='I started with websites and kept asking what happens underneath. At 42 Wolfsburg I co-built a shell and a chat server. Now I’m learning assembly and making robots follow light.';
   const image=q('.portrait');
   const box=document.createElement('div');
   box.className='portrait-shell';

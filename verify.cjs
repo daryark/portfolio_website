@@ -28,7 +28,11 @@ vm.runInNewContext(run('collection')+'\n'+run('content')+'\n'+run('traces')+'\n'
    if(img?.endsWith('.mp4'))assert.ok(poster);
   }
  }
- const required=[intro,about,...life.flatMap(x=>x.slice(1)),...updates.flat(),...journey.flatMap(x=>x.slice(1)),
+ assert.equal(milestones.length,journey.length);
+ for(const [,ids] of milestones)for(const id of ids)assert.ok(projects.some(p=>p.id===id));
+ for(const id of Object.keys(reflections))assert.ok(projects.some(p=>p.id===id));
+ assert.deepEqual(Object.keys(instructions),['floors','tracks','gallery']);
+ const required=[intro,about,...Object.values(reflections).flat(),'English CV','Download CV','View CV','Open PDF','Play demos','Pause demos','What’s next','My journey',...life.flatMap(x=>x.slice(1)),...updates.flat(),...journey.flatMap(x=>x.slice(1)),
   ...Object.values(notes),...Object.values(stories).flat().map(x=>x[0]),...projects.flatMap(p=>[p.summary,p.role]),
   ...Object.values(instructions),...Object.values(mediaAlt),...Object.values(eventInfo),'I’m','Open full image in a new tab','slides','demos'];
  for(const text of required)for(const locale of ['de','uk'])assert.ok(translations[text]?.[locale],text);
@@ -110,3 +114,10 @@ function checkPreferences(blocked) {
 checkPreferences(false);
 checkPreferences(true);
 console.log('Verified auto defaults, live changes, overrides and unavailable storage.');
+
+assert.ok(!index.includes('data-view="timeline"'));
+assert.match(index,/download="Daria_Yarkovska_CV.pdf"/);
+if(vm.runInNewContext(run("collection")+"\nincludeCV")){
+assert.equal(fs.readFileSync('dist/Daria_Yarkovska_CV.pdf').subarray(0,5).toString(),'%PDF-');
+assert.ok(fs.existsSync('dist/media/cv-en.png'));
+}

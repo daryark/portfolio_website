@@ -21,6 +21,7 @@
 <link rel="stylesheet" href="preferences.css">
 <link rel="stylesheet" href="palettes.css">
 <link rel="stylesheet" href="traces.css">
+<link rel="stylesheet" href="story.css">
 <script defer src="lab.js"></script>
 </head>
 <body>
@@ -52,10 +53,14 @@
 <div class="bio"><div class="hello">Hi, I’m</div>
 <h1>Daria <br>Yarkovska<span>.</span></h1>
 <p class="specialty">C/C++ Software Engineer</p><p id="intro"></p>
-<div class="actions"><a class="primary" href="#work">Explore my work</a><a href="https://github.com/daryark">GitHub</a><a href="https://www.linkedin.com/in/daria-yarkovska/">LinkedIn</a></div>
+<dl class="status">
+<div><dt translate="no">$ current</dt><dd>Learning x86-64 Assembly and building robots with Arduino</dd></div>
+<div><dt translate="no">$ looking_for</dt><dd>A junior C/C++ or embedded role in Germany</dd></div>
+</dl>
+<div class="actions"><a class="primary" id="viewCV" href="Daria_Yarkovska_CV.pdf" aria-haspopup="dialog"><span>View CV</span> <small translate="no">EN</small></a><a href="https://github.com/daryark">GitHub</a><a href="https://www.linkedin.com/in/daria-yarkovska/">LinkedIn</a></div>
 </div></div>
 <section class="wrap lined" id="work">
-<div class="heading"><h2>Selected work</h2><a href="#gallery">All projects</a></div>
+<div class="heading"><h2>Selected work</h2><div class="workLinks"><button id="motion" hidden>Pause demos</button><a href="#gallery">All projects</a></div></div>
 <div class="features" id="featured"></div>
 </section>
 <section class="wrap lined" id="events">
@@ -67,7 +72,7 @@
 <div class="wrap">
 <div class="heading"><h2>Project explorer</h2><button class="outline" aria-expanded="false" aria-controls="filters" id="filterButton">Filters</button></div>
 <div class="toolbar" id="modes">
-<button data-view="floors">3D floors</button><button data-view="tracks">2D tracks</button><button data-view="timeline">Journey</button><button data-view="gallery">Gallery</button>
+<button data-view="floors">3D floors</button><button data-view="tracks">2D tracks</button><button data-view="gallery">Gallery</button>
 </div>
 <div hidden id="filters"></div>
 <div class="heading guide"><p id="guide"></p><span id="count" role="status"></span></div>
@@ -76,11 +81,11 @@
 
 <div class="key" id="statusKey"><span><i></i>Completed</span><span><i class="active"></i>In progress</span><span><i class="planned"></i>Planned</span></div>
 </div></section>
-<section class="wrap" id="journey"><div class="columns"><h2>How I got here</h2><div id="steps"></div></div></section>
+<section class="wrap" id="journey"><div class="columns"><h2>My journey</h2><div id="steps"></div></div></section>
 <section class="wrap lined" id="about">
 <h2>Beyond the code</h2><p class="lead" id="aboutText"></p><div class="events" id="life"></div>
 </section>
-<section class="wrap lined" id="now"><div class="columns"><h2>Now &amp; next</h2><div id="update"></div></div></section>
+<section class="wrap lined" id="now"><div class="columns"><h2>What’s next</h2><div id="update"></div></div></section>
 </main>
 <footer id="contact"><div class="wrap">
 <small>Wolfsburg · Open to relocation within Germany</small>
@@ -88,10 +93,18 @@
 <p>I'm looking for a junior C/C++ or embedded software engineering role in Germany.</p>
 <div class="actions"><a class="primary" href="https://www.linkedin.com/in/daria-yarkovska/">Contact on LinkedIn</a><a href="https://github.com/daryark">GitHub</a><a href="#home">Back to top</a></div>
 </div></footer>
+<dialog id="resume" aria-labelledby="cvTitle">
+<div class="heading"><h2 id="cvTitle">English CV</h2><button aria-label="Close preview" id="closeCV">×</button></div>
+<div class="cvLinks"><a href="Daria_Yarkovska_CV.pdf" target="_blank" rel="noopener">Open PDF</a>
+<a class="primary" href="Daria_Yarkovska_CV.pdf" download="Daria_Yarkovska_CV.pdf">Download CV</a></div>
+<a href="Daria_Yarkovska_CV.pdf" target="_blank" rel="noopener"><img id="cvPage" alt="Daria Yarkovska · CV (EN)" width="1343" height="1900"></a>
+</dialog>
 <dialog id="details" aria-labelledby="name">
 <div class="heading"><small id="meta"></small><button aria-label="Close preview" id="close">×</button></div>
 <h2 id="name"></h2><p id="outcome"></p><p id="role"></p>
+<aside id="reflection" hidden><h3></h3><p></p></aside>
 <div id="preview"></div>
+<a id="gameplay" hidden href="https://www.linkedin.com/feed/update/urn:li:activity:7483129602417106945/" target="_blank" rel="noopener">Watch gameplay on LinkedIn</a>
 <div id="caption" aria-live="polite"></div>
 <div class="heading" id="slideActions"><button id="prev">Previous</button><span id="page"></span><button id="next">Next</button></div>
 <div class="heading"><span id="badges" translate="no" lang="en"></span><a id="repo">View on GitHub</a></div>

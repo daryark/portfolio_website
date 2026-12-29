@@ -1,6 +1,6 @@
 // Home page copy. Paths in photos override the illustrated placeholders, e.g. arduino: "media/robot.webp".
-const photos = {twin:'media/pg6.webp'};
-const intro = "At 42 Wolfsburg I co-built a shell and a chat server. Now I’m exploring embedded systems and robotics. I like figuring out how things work down to the last bit, and sharing what I learn with my team.";
+const photos = {fdf:'media/fdf.png',twin:'media/pg6.webp'};
+const intro = "I started with websites and kept asking what happens underneath. At 42 Wolfsburg, that curiosity took me from writing my own C library to keeping a multiplayer game in sync.";
 const about = "There’s a point in a team project when everyone’s stuck and somebody finally asks the obvious question. I like being the person who asks it. I’m just as happy when a teammate spots something I’ve missed.";
 const life = [
  ["volley","On the court","I’ve played volleyball for about ten years. My favourite part is turning a difficult save into a chance for a teammate to attack."],
@@ -8,23 +8,104 @@ const life = [
  ["people","With a new team","I’ll travel to another city to spend a weekend building something with people I’ve just met. That’s half the appeal of a hackathon for me."]
 ];
 const updates = [
- ["Working on libasm","What does a C library function look like to the processor? I’m rewriting a few in x86-64 assembly as part of my advanced studies at 42."],
- ["Next up","I plan to join the Embedded Piscine at 42 Berlin to work directly with microcontroller registers, timers and interrupts."]
+  [
+    "Closer to the chip",
+    "I plan to join the Embedded Piscine at 42 Berlin. I want to control a microcontroller directly in C and see how timers and interrupts change the way a device responds."
+  ],
+  [
+    "Beyond C++98",
+    "I learned C++98 at 42. For libftpp I’d like to revisit familiar library functions with modern C++ and see which parts I’d write differently today."
+  ]
 ];
 const journey = [
- ["2022–23","From management to software","I started with JavaScript and React at GoIT. Working on Wallet gave me my first taste of building an interface as a team."],
- ["42 Wolfsburg","What happens underneath?","At 42 I started over in C. I wrote my own library functions, then used them to turn a grid of numbers into a landscape I could rotate."],
- ["2024–26","Connecting the pieces","I went from piping commands between processes to connecting people through a chat server. For my final project, Tetra, I helped keep a multiplayer game in sync."],
- ["2025–26","Out of the classroom","I joined hackathons in agriculture, manufacturing and logistics. I also spent four months contributing to the Python backend of a speech translation startup."],
- ["Now","Closer to the hardware","I finished the 42 core curriculum in July 2026. I’m now studying network and systems architecture and looking for a junior C/C++ or embedded role in Germany."]
+  [
+    "2022–23",
+    "My first shared codebase",
+    "I moved from management into web development. On Wallet, I built part of the interface and helped organise the team’s work. I liked having a hand in both."
+  ],
+  [
+    "2023–24",
+    "From numbers to mountains",
+    "At 42 Wolfsburg I started again with C. Writing my own string and memory functions seemed abstract until I needed them to turn a file full of numbers into a landscape I could rotate."
+  ],
+  [
+    "2024–26",
+    "Getting two sides to agree",
+    "In Minishell, my parser and my teammate’s executor had to agree on what a command meant. Later, as tech lead on Tetra, I faced a similar question. How do we keep players and spectators looking at the same match?"
+  ],
+  [
+    "2025–26",
+    "Building for someone else",
+    "At hackathons in Hannover and Berlin, I had to think like a farmer, a technician and a logistics planner. On the factory challenge, I helped turn a robot fault into a repair workflow we could explain to a jury. We placed third."
+  ],
+  [
+    "Now",
+    "From software to motion",
+    "I finished the 42 core curriculum in July 2026 and spent four months working on a Python backend for speech translation. What keeps pulling me towards embedded work is the moment I move a light and see a motor respond to my code."
+  ]
 ];
+const milestones = [
+  [
+    "JavaScript · React · Redux",
+    [
+      "wallet",
+      "ukraine"
+    ]
+  ],
+  [
+    "C · Memory management · MiniLibX",
+    [
+      "libft",
+      "gnl",
+      "fdf"
+    ]
+  ],
+  [
+    "Unix · TCP/IP · Socket.IO",
+    [
+      "shell",
+      "irc",
+      "tetra"
+    ]
+  ],
+  [
+    "Modbus · AI · Data quality",
+    [
+      "agri",
+      "bcx",
+      "twin"
+    ]
+  ],
+  [
+    "Python · C++ · Arduino · x86-64",
+    [
+      "coco",
+      "arduino",
+      "asm"
+    ]
+  ]
+];
+const reflections = {
+  "shell": [
+    "A first for me",
+    "One merge, and it worked. Before we split up the work, we agreed on the C structs and what to call each field. We both checked how Bash handles tricky combinations of quotes, pipes and redirections. When we put our halves together, my parser handed his code exactly what it expected, in the right order."
+  ],
+  "asm": [
+    "What I learned the hard way",
+    "In C, I could read the condition right inside an if. In Assembly, je made me ask where the comparison had gone. Following the zero flag from cmp to je finally made the loop in my ft_strlen click."
+  ],
+  "fdf": [
+    "What worked",
+    "Once I could draw the map, I wanted to explore it. I added rotation around all three axes and a separate height control so I could exaggerate small differences in elevation without stretching the whole map."
+  ]
+};
 const tracks={
  s:["Systems programming","#63adff"],a:["Algorithms & data structures","#ba9afa"],n:["Networking & communication","#56dab1"],
  e:["Embedded & robotics","#ffae6c"],b:["Backend & architecture","#60dcea"],u:["Frontend & UI","#ff99cb"],
  d:["DevOps & infrastructure","#ffd967"],i:["AI & data","#ff817f"],g:["Computer graphics","#eef4ff"]
 };
 const floors=["Early web","42 Wolfsburg","Personal projects","Hackathons","Work & startups"];
-const featured=['arduino','irc','fdf','tetra'];
+const featured=['arduino','fdf','tetra','irc','shell'];
 const hacks=['agri','bcx','twin'];
 // Ordered by first work, then planned items. Reorder here when dates are confirmed.
 // id, title, floor, track keys, tools, format, contribution, outcome, public repo, status, short name
@@ -41,7 +122,7 @@ const projects=[
  ['fdf','FdF',1,'ga','C MiniLibX','Solo','I built the viewer from scratch in C, including the map parser, line drawing and interactive camera controls.','A wireframe terrain viewer with two projections and rotation around all three axes.','FdF'],
  ['mini','Minitalk',1,'sn','C Unix','Solo','I encoded messages in Unix signals.','Two processes exchange text one bit at a time.','minitalk'],
  ['push','push_swap',1,'a','C','Solo','I used two stacks and a small set of moves to sort numbers.','Sorting with a strict limit on the operations available.','push_swap'],
- ['shell','Minishell',1,'s','C Unix','Team','I co-developed a shell in C, working with processes, signals and file descriptors.','Run commands, pass output between processes and redirect it to files in a custom Unix shell.','minishell'],
+ ['shell','Minishell',1,'s','C Unix','Team','I wrote the parser. It turns a line of text into commands, arguments and redirections for my teammate’s execution code.','Run commands, pass output between processes and redirect it to files in a custom Unix shell.','minishell'],
  ['philo','Philosophers',1,'sa','C Threads','Solo','I used threads, mutexes and a monitor to coordinate competing tasks.','A simulation of threads competing for shared resources.','philosophers',null,'Philo'],
  ['cube','cub3D',1,'g','C MiniLibX','Team','I supported the team by testing the game and fixing bugs.','A team-built 3D maze viewed from a player’s perspective.'],
  ['cpp','C++ modules 00–09',1,'sa','C++ STL','Solo','I completed ten modules on classes, memory, templates and algorithms.','A collection of exercises from object lifetimes to sorting.','cpp_modules',null,'C++ 00–09'],
@@ -69,7 +150,7 @@ const notes={
  irc:"The server uses poll to check which sockets are ready, so an idle client doesn’t hold up the others.",
  tetra:"Players can enter quickplay, host a private room or watch a live match. Socket.IO carries inputs and server updates.",
  arduino:"I started with a single servo, then added a second axis so the tracker could follow changes in height as well as direction.",
- shell:"A pipeline lets one program produce a list of files while the next filters it. The shell has to close the right file descriptors so neither program waits forever.",
+ shell:"The first | is inside quotes, so it stays in the text. The second connects two commands. The word counter receives three words, including the literal |.",
  cpp:"I explored generic code in Array and iter, then compared how a sorting algorithm behaves with different containers in PmergeMe.",
  docker:"NGINX receives requests, WordPress runs the application and MariaDB stores the data. Each runs in a separate container.",
  push:"The program prints its moves. That makes it possible to measure how much work a sorting strategy needs.",
@@ -94,6 +175,7 @@ if (includeMedia) {
   camp: 'A camping chair, a dog and a sunny patch of forest.'
  });
  life[2] = ['camp','Out in the woods','A camping chair, a patch of sun and a dog who’s very sure my hand belongs on their head.'];
+ stories.fdf = [['The terrain viewer running on a sample height map.',gallery('fdf.mp4'),photos.fdf]];
  stories.arduino = [
   ['Move the light and the tracker turns to follow it. Two servos let it look up and down as well as left and right.',gallery('tracker.mp4'),gallery('tracker.webp')],
   ['Turn the dial to change the LED brightness. The LCD shows the percentage as it changes.',gallery('lcd.mp4'),gallery('lcd.webp')]

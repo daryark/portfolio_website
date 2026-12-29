@@ -3,7 +3,6 @@ let mode='floors';
 const instructions={
  floors:'Each floor shows where I worked or learned. Choose a colour to trace a skill, or a circle to see my work.',
  tracks:'Start at the left. Follow each line to the right, then back along the next row. Numbers show the order.',
- timeline:'Follow the milestones and open any project along the way.',
  gallery:'Browse all projects or filter by technology, format and status.'
 };
 const tech=p=>[...new Set(p.tools.map(t=>['TypeScript','React','Node.js','Redux','Socket.IO'].includes(t)?'JavaScript':t))];
@@ -185,10 +184,6 @@ function render(){
   if(map.querySelector('.track-scroll').scrollWidth>map.clientWidth) $('guide').textContent=tr('Swipe along the rows. Start at 1 on the left, then follow the numbers back along the next row.');
  }
  if(mode==='gallery')map.innerHTML=projects.map(p=>'<a '+href(p)+' class="entry'+dim(p)+'"><small>'+tr(floors[p.floor])+'</small><h3>'+tr(p.name)+'</h3><p>'+tr(p.summary)+'</p></a>').join('');
- if(mode==='timeline'){
-  const cuts=[0,4,12,20,25,projects.length];
-  map.innerHTML=journey.map(([date,title,text],i)=>'<article><small>'+tr(date)+'</small><h3>'+tr(title)+'</h3><p>'+tr(text)+'</p>'+projects.slice(cuts[i],cuts[i+1]).map(p=>'<a '+href(p)+' class="'+dim(p)+'">'+tr(p.name)+'</a>').join('')+'</article>').join('');
- }
 }
 let drag;
 map.onpointerdown=e=>{

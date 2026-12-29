@@ -775,5 +775,153 @@ const translations = {
   "Switch to dark mode": {
     "de": "Zum dunklen Modus wechseln",
     "uk": "Увімкнути темний режим"
+  },
+  "I started with websites and kept asking what happens underneath. At 42 Wolfsburg, that curiosity took me from writing my own C library to keeping a multiplayer game in sync.": {
+    "de": "Ich habe mit Websites angefangen und wollte immer wissen, was dahinter passiert. An der 42 Wolfsburg führte mich diese Neugier von meiner eigenen C-Bibliothek bis zur Synchronisierung eines Multiplayer-Spiels.",
+    "uk": "Я почала з вебсайтів і весь час хотіла знати, що під капотом. У 42 Wolfsburg ця цікавість привела мене від власної бібліотеки на C до синхронізації багатокористувацької гри."
+  },
+  "Learning x86-64 Assembly and building robots with Arduino": {
+    "de": "Ich lerne x86-64 Assembly und baue Roboter mit Arduino",
+    "uk": "Вивчаю x86-64 Assembly і збираю роботів на Arduino"
+  },
+  "A junior C/C++ or embedded role in Germany": {
+    "de": "Eine Juniorstelle im Bereich C/C++ oder Embedded Systems in Deutschland",
+    "uk": "Позиція Junior C/C++ або Embedded Engineer у Німеччині"
+  },
+  "View CV": {
+    "de": "Lebenslauf",
+    "uk": "Резюме"
+  },
+  "Download CV": {
+    "de": "Herunterladen",
+    "uk": "Завантажити резюме"
+  },
+  "Open PDF": {
+    "de": "PDF öffnen",
+    "uk": "Відкрити PDF"
+  },
+  "English CV": {
+    "de": "Lebenslauf auf Englisch",
+    "uk": "Резюме англійською"
+  },
+  "My journey": {
+    "de": "Mein Weg",
+    "uk": "Мій шлях"
+  },
+  "What’s next": {
+    "de": "Was als Nächstes kommt",
+    "uk": "Що далі"
+  },
+  "Team · C & Unix": {
+    "de": "Team · C & Unix",
+    "uk": "Команда · C & Unix"
+  },
+  "Watch gameplay on LinkedIn": {
+    "de": "Gameplay auf LinkedIn ansehen",
+    "uk": "Переглянути гру в LinkedIn"
+  },
+  "Pause demos": {
+    "de": "Demos pausieren",
+    "uk": "Призупинити демо"
+  },
+  "Play demos": {
+    "de": "Demos abspielen",
+    "uk": "Відтворити демо"
+  },
+  "A first for me": {
+    "de": "Eine Premiere für mich",
+    "uk": "Мій перший такий досвід"
+  },
+  "What worked": {
+    "de": "Was gut funktioniert hat",
+    "uk": "Що спрацювало"
+  },
+  "What I learned the hard way": {
+    "de": "Was ich auf die harte Tour gelernt habe",
+    "uk": "Чого мене навчили помилки"
+  },
+  "What I learned": {
+    "de": "Was ich gelernt habe",
+    "uk": "Що я зрозуміла"
+  },
+  "I wrote the parser. It turns a line of text into commands, arguments and redirections for my teammate’s execution code.": {
+    "de": "Ich schrieb den Parser. Er zerlegt die Eingabe in Befehle, Argumente und Umleitungen für den Ausführungsteil meines Teampartners.",
+    "uk": "Я написала парсер. Він розбирає рядок на команди, аргументи й перенаправлення та передає їх у код виконання мого напарника."
+  },
+  "One merge, and it worked. Before we split up the work, we agreed on the C structs and what to call each field. We both checked how Bash handles tricky combinations of quotes, pipes and redirections. When we put our halves together, my parser handed his code exactly what it expected, in the right order.": {
+    "de": "Ein Merge und es lief. Vor der Aufteilung einigten wir uns auf die C-Structs und die Feldnamen. Wir prüften beide, wie Bash mit kniffligen Kombinationen aus Anführungszeichen, Pipes und Umleitungen umgeht. Beim Zusammenführen lieferte mein Parser genau das, was sein Code erwartete, in der richtigen Reihenfolge.",
+    "uk": "Один merge, і все запрацювало. Ми заздалегідь узгодили структури в C та назви полів. Обоє розібралися, як Bash обробляє складні комбінації лапок, пайпів і перенаправлень. Коли ми об’єднали код, мій парсер передав напарникові саме ті дані й саме в тому порядку, на які розраховував його код."
+  },
+  "In C, I could read the condition right inside an if. In Assembly, je made me ask where the comparison had gone. Following the zero flag from cmp to je finally made the loop in my ft_strlen click.": {
+    "de": "In C stand die Bedingung direkt im if. Bei je in Assembly fragte ich mich, wo der Vergleich geblieben war. Als ich das Zero Flag von cmp bis je verfolgte, verstand ich die Schleife in meinem ft_strlen.",
+    "uk": "У C умову видно прямо в if. А в Assembly я дивилась на je й питала себе, куди поділося порівняння. Коли простежила за Zero Flag від cmp до je, нарешті зрозуміла цикл у своєму ft_strlen."
+  },
+  "Once I could draw the map, I wanted to explore it. I added rotation around all three axes and a separate height control so I could exaggerate small differences in elevation without stretching the whole map.": {
+    "de": "Als ich die Karte zeichnen konnte, wollte ich sie erkunden. Ich ergänzte die Drehung um alle drei Achsen und eine separate Höhensteuerung. So konnte ich kleine Höhenunterschiede hervorheben, ohne die ganze Karte zu strecken.",
+    "uk": "Щойно я навчилася малювати карту, захотілося її роздивитися. Я додала обертання навколо трьох осей та окреме керування висотою, щоб підкреслити невеликі перепади рельєфу, не розтягуючи всю карту."
+  },
+  "My first shared codebase": {
+    "de": "Mein erstes gemeinsames Projekt",
+    "uk": "Мій перший командний проєкт"
+  },
+  "I moved from management into web development. On Wallet, I built part of the interface and helped organise the team’s work. I liked having a hand in both.": {
+    "de": "Ich wechselte vom Management in die Webentwicklung. Bei Wallet entwickelte ich einen Teil der Oberfläche und half, die Teamarbeit zu organisieren. Mir gefiel die Kombination.",
+    "uk": "Я перейшла з менеджменту у веброзробку. У Wallet працювала над інтерфейсом і допомагала організувати роботу команди. Мені подобалося поєднувати ці дві ролі."
+  },
+  "From numbers to mountains": {
+    "de": "Von Zahlen zu Bergen",
+    "uk": "Від чисел до гір"
+  },
+  "At 42 Wolfsburg I started again with C. Writing my own string and memory functions seemed abstract until I needed them to turn a file full of numbers into a landscape I could rotate.": {
+    "de": "An der 42 Wolfsburg fing ich mit C neu an. Eigene Funktionen für Strings und Speicher wirkten abstrakt, bis ich damit aus einer Datei voller Zahlen eine drehbare Landschaft machte.",
+    "uk": "У 42 Wolfsburg я почала з нуля з C. Власні функції для роботи з рядками й пам’яттю здавалися абстрактними, аж поки з їхньою допомогою я не перетворила файл із числами на рельєф, який можна обертати."
+  },
+  "Getting two sides to agree": {
+    "de": "Damit beide Seiten sich verstehen",
+    "uk": "Як домовитися про спільні правила"
+  },
+  "In Minishell, my parser and my teammate’s executor had to agree on what a command meant. Later, as tech lead on Tetra, I faced a similar question. How do we keep players and spectators looking at the same match?": {
+    "de": "In Minishell mussten mein Parser und der Ausführungscode meines Teampartners einen Befehl gleich verstehen. Als Tech Lead bei Tetra stand ich später vor einer ähnlichen Frage. Wie sehen Spieler und Zuschauer denselben Spielstand?",
+    "uk": "У Minishell мій парсер і код виконання напарника мали однаково розуміти команду. Згодом як техлід у Tetra я зіткнулася зі схожим питанням. Як зробити так, щоб гравці й глядачі бачили один і той самий матч?"
+  },
+  "Building for someone else": {
+    "de": "Für andere entwickeln",
+    "uk": "Для кого ми це робимо"
+  },
+  "At hackathons in Hannover and Berlin, I had to think like a farmer, a technician and a logistics planner. On the factory challenge, I helped turn a robot fault into a repair workflow we could explain to a jury. We placed third.": {
+    "de": "Bei Hackathons in Hannover und Berlin versetzte ich mich in die Landwirtschaft, die Instandhaltung und die Logistik. Bei der Industrieaufgabe half ich, aus einer Roboterstörung einen verständlichen Reparaturablauf für die Jury zu machen. Wir wurden Dritte.",
+    "uk": "На хакатонах у Ганновері й Берліні я ставила себе на місце фермера, техніка та логіста. У виробничому завданні я допомогла показати журі шлях від помилки робота до плану ремонту. Ми посіли третє місце."
+  },
+  "From software to motion": {
+    "de": "Vom Code zur Bewegung",
+    "uk": "Від коду до руху"
+  },
+  "I spent four months on a Python backend for a speech translation prototype. What keeps pulling me towards embedded work is the moment I move a light and see a motor respond to my code.": {
+    "de": "Vier Monate lang arbeitete ich am Python-Backend eines Prototyps für Sprachübersetzung. Was mich immer wieder zu Embedded Systems zieht, ist der Moment, in dem ich eine Lampe bewege und ein Motor auf meinen Code reagiert.",
+    "uk": "Чотири місяці я працювала над Python-бекендом прототипу голосового перекладача. А в embedded мене щоразу тягне той момент, коли я рухаю лампу й бачу, як завдяки моєму коду реагує мотор."
+  },
+  "Closer to the chip": {
+    "de": "Näher am Chip",
+    "uk": "Ближче до мікроконтролера"
+  },
+  "I plan to join the Embedded Piscine at 42 Berlin. I want to control a microcontroller directly in C and see how timers and interrupts change the way a device responds.": {
+    "de": "Ich möchte an der Embedded Piscine der 42 Berlin teilnehmen. Ich will einen Mikrocontroller direkt in C steuern und sehen, wie Timer und Interrupts seine Reaktion beeinflussen.",
+    "uk": "Планую пройти Embedded Piscine у 42 Berlin. Хочу керувати мікроконтролером напряму на C й побачити, як таймери та переривання впливають на реакцію пристрою."
+  },
+  "Beyond C++98": {
+    "de": "Nach C++98",
+    "uk": "Після C++98"
+  },
+  "I learned C++98 at 42. For libftpp I’d like to revisit familiar library functions with modern C++ and see which parts I’d write differently today.": {
+    "de": "An der 42 habe ich C++98 gelernt. Für libftpp möchte ich vertraute Bibliotheksfunktionen mit modernem C++ neu schreiben und sehen, was ich heute anders lösen würde.",
+    "uk": "У 42 я вивчала C++98. У libftpp хочу повернутися до знайомих бібліотечних функцій із сучасним C++ і побачити, що сьогодні написала б інакше."
+  },
+  "The first | is inside quotes, so it stays in the text. The second connects two commands. The word counter receives three words, including the literal |.": {
+    "de": "Das erste | steht in Anführungszeichen und bleibt im Text. Das zweite verbindet zwei Befehle. Der Wortzähler bekommt drei Wörter, einschließlich des Zeichens |.",
+    "uk": "Перший | у лапках, тож він залишається в тексті. Другий з’єднує дві команди. Лічильник отримує три слова, включно із самим символом |."
+  },
+  "I finished the 42 core curriculum in July 2026 and spent four months working on a Python backend for speech translation. What keeps pulling me towards embedded work is the moment I move a light and see a motor respond to my code.": {
+    "de": "Im Juli 2026 habe ich das Kernprogramm der 42 abgeschlossen. Vier Monate lang arbeitete ich an einem Python-Backend für Sprachübersetzung. Was mich immer wieder zu Embedded Systems zieht, ist der Moment, in dem ich eine Lampe bewege und ein Motor auf meinen Code reagiert.",
+    "uk": "У липні 2026 року я закінчила основну програму 42. Чотири місяці працювала над Python-бекендом голосового перекладача. А в embedded мене щоразу тягне той момент, коли я рухаю лампу й бачу, як завдяки моєму коду реагує мотор."
   }
 };

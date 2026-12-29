@@ -6,7 +6,7 @@ function traceArt(id){
  const rect=(x,y,w,h,fill='none',r=1)=>'<rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" rx="'+r+'" fill="'+fill+'"/>';
  const ring=(x,y,r,fill='none')=>'<circle cx="'+x+'" cy="'+y+'" r="'+r+'" fill="'+fill+'"/>';
  const accent='var(--signal)',paper='var(--scope)',white='#eaf3fa';
- const file={arduino:'light_tracker.ino',irc:'ft_irc.cpp',fdf:'heightmap.fdf',tetra:'game.ts',agri:'MODBUS / I/O'}[id]||id;
+ const file={arduino:'light_tracker.ino',irc:'ft_irc / protocol example',shell:'minishell / t_cmdarr',fdf:'heightmap.fdf',tetra:'Tetra / multiplayer',agri:'MODBUS / I/O'}[id]||id;
  let graphic='',note='';
  if(id==='arduino'){
   note='follow the light!';
@@ -25,11 +25,30 @@ function traceArt(id){
    repeat(4,i=>ring(180+232*(i%2),102+58*Math.floor(i/2),2))+'</g>'+
    '<path class="beam" d="M296 131L492 86" stroke-dasharray="4 6" opacity=".6"/>'+
    '<g class="target" transform="translate(492 86)">'+ring(0,0,14)+ring(0,0,4,'var(--highlight)')+line('M-25 0h16M9 0h16M0 -25v16M0 9v16')+'</g></g>';
- }else if(id==='irc'){
-  graphic=rect(59,76,522,216,paper,4)+line('M59 121H581','opacity=".5"')+
-   txt(83,106,'#wolfsburg',19)+txt(555,106,'TCP',16,accent,'end')+
-   ['ping','pong','I prefer volleyball.'].map((m,i)=>txt(83,160+42*i,i===1?'&lt;server&gt;':'&lt;daria&gt;',23,i===1?'var(--highlight)':accent)+txt(215,160+42*i,m,23,white)).join('')+
-   txt(84,276,'> _',20);
+ }else if(['shell','irc','tetra'].includes(id)){
+  const yellow='var(--highlight)';
+  const block=(x,y,w,h,title,sub)=>rect(x,y,w,h,paper,5)+txt(x+w/2,y+h/2-5,title,21,white,'middle')+txt(x+w/2,y+h/2+22,sub,17,accent,'middle');
+  const arrow=(x,y,d)=>line('M'+x+' '+y+'h'+d+'m'+(d>0?'-8':'8')+' -7l'+(d>0?'8':'-8')+' 7 '+(d>0?'-8':'8')+' 7','stroke-width="2" stroke="'+yellow+'"');
+  if(id==='shell'){
+   graphic=txt(40,100,'$ echo "hello | world" | wc -w',26,white)+
+    line('M72 115H377M450 115H532','stroke="'+yellow+'" stroke-width="2"')+
+    block(37,161,248,86,'cmdarr[0]','echo  "hello | world"')+arrow(287,204,62)+
+    block(351,161,162,86,'cmdarr[1]','wc -w')+arrow(515,204,43)+txt(580,212,'3',31,yellow,'middle')+
+    txt(40,300,'stdout',19)+txt(354,300,'stdin',19);
+  }else if(id==='irc'){
+   graphic=block(38,87,165,84,'client A','daria')+block(437,87,165,84,'client B','teammate')+
+    block(244,87,152,84,'ircserv','poll()')+arrow(205,129,37)+arrow(398,129,37)+
+    txt(43,222,'PRIVMSG #wolfsburg :ping',21,white)+txt(43,260,'&lt;teammate&gt; pong',21,white)+
+    txt(43,298,'&lt;daria&gt; I prefer volleyball.',21,yellow);
+  }else{
+   note='in sync?';
+   graphic=block(28,124,148,94,'Player','input')+arrow(178,171,56)+
+    block(236,124,170,94,'Node.js','game state')+
+    block(462,60,158,88,'Players','React')+block(462,196,158,88,'Spectator','React')+
+    line('M406 171h22V104h8M428 171v69h8','stroke="'+yellow+'" stroke-width="2"')+
+    arrow(436,104,24)+arrow(436,240,24)+txt(320,92,'Socket.IO',20,yellow,'middle')+
+    txt(320,257,'match room',18,accent,'middle');
+  }
  }else if(id==='fdf'){
   note='just a bunch of ints';
   const point=(x,y)=>{
@@ -38,15 +57,6 @@ function traceArt(id){
   };
   graphic=repeat(41,y=>line('M'+repeat(41,x=>point(x,y)+' ')+'L'+point(40,y+1)+' '+point(0,y+1)+'Z','fill="'+paper+'" stroke-width="1.35"'))+
    repeat(41,x=>line('M'+repeat(41,y=>point(x,y)+' '),'opacity=".7" stroke-width="1.1"'));
- }else if(id==='tetra'){
-  note='in sync?';
-  graphic=[74,406].map((x,i)=>'<g transform="translate('+x+' 68)">'+
-   rect(0,0,160,224,paper)+repeat(9,j=>line('M'+(16+j*16)+' 0v224','opacity=".12"'))+
-   repeat(13,j=>line('M0 '+(16+j*16)+'h160','opacity=".12"'))+
-   [3,3,2,1,1,2,2,3,4,4].map((n,j)=>repeat(n,k=>rect(j*16+1,209-k*16,14,14,'currentColor'))).join('')+
-   [[3,4],[4,4],[5,4],[4,3]].map(([u,v])=>rect(u*16+1,v*16,14,14,'var(--highlight)')).join('')+
-   txt(80,115,'0'+(i+1),17,accent,'middle')+'</g>').join('')+
-   line('M246 171h145l-9-9m-135 29h145m-145 0 9 9','stroke-width="2"')+txt(320,149,'Socket.IO',18,white,'middle');
  }else if(id==='agri'){
   graphic=repeat(12,i=>line('M'+(28+i*50)+' 58v234','opacity=".2"'))+
    rect(58,162,524,12)+repeat(12,i=>'<g transform="translate('+(78+44*i)+' 174)">'+ring(0,4,4)+line('M0 8L-20 80H20Z',i<3||i>9?'stroke-dasharray="3 5"':'fill="currentColor" fill-opacity=".29"')+'</g>')+

@@ -29,3 +29,15 @@ Run `node verify.cjs` to check the catalogue, map, language selection and themes
 The public checkout uses illustrated covers and the existing public slides. Keep `includeMedia` in `dist/collection.js` false unless approved media is present in `dist/media/gallery/`. The optional gallery paths and captions are in `dist/content.js`. For video slides, use a caption, video path and WebP poster. The player loads on demand. New raw photos, videos and presentation files should stay outside the repository.
 
 Keep code, file names, technology labels, technical tracks and programming jokes in English. Use `translate="no"` for inline exceptions and translate the surrounding copy separately.
+
+## Local editing
+
+Edit the introduction, milestones, reflections and project descriptions in `dist/content.js`. The two status lines in the hero are in `dist/index.html`. Keep the English keys in `dist/translations.js` in sync for German and Ukrainian.
+
+The public version uses Explore my work until a CV is available. To enable the English CV locally, add `dist/Daria_Yarkovska_CV.pdf` and a preview at `dist/media/cv-en.png`, then set `includeCV` in `dist/collection.js` to true. To create the preview run:
+
+```sh
+pdftoppm -scale-to 1900 -singlefile -png dist/Daria_Yarkovska_CV.pdf dist/media/cv-en
+```
+
+The Arduino demo and interactive drawing appear together when the optional gallery is present and `includeMedia` is true. Both flags default to false. Keep them false when distributing the code without those files.
