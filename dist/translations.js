@@ -751,5 +751,29 @@ const translations = {
   "Team Pastiche placed second in the Data Quality Cockpit challenge at the Volkswagen × Databricks hackathon.": {
     "de": "Team Pastiche belegte bei der Data Quality Cockpit Challenge des Volkswagen × Databricks Hackathons den zweiten Platz.",
     "uk": "Команда Pastiche посіла друге місце у завданні Data Quality Cockpit на хакатоні Volkswagen × Databricks."
+  },
+  "Preview colors": {
+    "de": "Farbvorschau",
+    "uk": "Переглянути кольори"
+  },
+  "Basic blue / yellow": {
+    "de": "Blau / Gelb",
+    "uk": "Синій / жовтий"
+  },
+  "Circuit green": {
+    "de": "Platinen-Grün",
+    "uk": "Зелений плати"
+  },
+  "Dark mode": {
+    "de": "Dunkelmodus",
+    "uk": "Темний режим"
+  },
+  "Switch to light mode": {
+    "de": "Zum hellen Modus wechseln",
+    "uk": "Увімкнути світлий режим"
+  },
+  "Switch to dark mode": {
+    "de": "Zum dunklen Modus wechseln",
+    "uk": "Увімкнути темний режим"
   }
 };

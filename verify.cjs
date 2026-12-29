@@ -1,29 +1,25 @@
 const fs=require('node:fs'),vm=require('node:vm'),assert=require('node:assert/strict');
 const run=n=>fs.readFileSync('dist/'+n+'.js','utf8');
-// The main URL must show the same illustrations as links saved with ?style=lab.
 const index=fs.readFileSync('dist/index.html','utf8');
-assert.match(index, /<html[^>]*class="lab"/);
-assert.match(index, /<link[^>]*href="lab.css"/);
-assert.match(index, /<script defer src="lab.js"><\/script>/);
-const styleSwitch=index.match(/<script>([^<]*URLSearchParams[^<]*)<\/script>/)[1];
-for(const search of ['', '?style=lab', '?utm_source=cv', '?style=classic']){
- const classes=new Set(['lab']), sheet={disabled:false};
- const document={documentElement:{classList:{remove:k=>classes.delete(k)}},getElementById:()=>sheet};
- vm.runInNewContext(styleSwitch,{URLSearchParams,location:{search},document});
- assert.equal(classes.has('lab'),search!=='?style=classic');
- assert.equal(sheet.disabled,!classes.has('lab'));
+assert.match(index, /<html[^>]*class="lab traces"/);
+assert.match(index, /id="theme" role="switch"/);
+assert.deepEqual([...index.matchAll(/data-color="(.*?)"/g)].map(m=>m[1]),['blue','green']);
+for(const palette of ['blue','green','copper','red','petrol','']){
+ const root={dataset:{}};
+ vm.runInNewContext(run('palettes'),{document:{documentElement:root,addEventListener(){}},location:{search:'?palette='+palette},URLSearchParams});
+ assert.equal(root.dataset.palette,palette==='green'?'green':'blue');
 }
 for(const joke of ['Hello, world!', 'valid pointer', 'I prefer volleyball.', 'just a bunch of ints', 'in sync?', 'follow the light!', 'daria.cpp'])assert.ok(run('lab').includes(joke),joke);
-const root={lang:'en',style:{},dataset:{}};
+const root={classList:{contains:()=>true},lang:'en',style:{},dataset:{}};
 const ctx={assert,fs,console,document:{documentElement:root},window:{addEventListener(){}}};
 vm.runInNewContext(run('translations')+'\n'+run('language'),ctx);
-vm.runInNewContext(run('collection')+'\n'+run('content')+'\n'+run('art')+'\n'+run('map').split('function checkboxes')[0].replace("const map=$('map');","const map={clientWidth:1024};")+'\n'+run('map').split('const dim=')[1].split('function render')[0].replace(/^/,'const dim=')+`
+vm.runInNewContext(run('collection')+'\n'+run('content')+'\n'+run('traces')+'\n'+run('art')+'\n'+run('map').split('function checkboxes')[0].replace("const map=$('map');","const map={clientWidth:1024};")+'\n'+run('map').split('const dim=')[1].split('function render')[0].replace(/^/,'const dim=')+`
  const matches=new Set(projects);
  const values=()=>[];
  assert.equal(new Set(projects.map(p=>p.id)).size,projects.length);
  for (const p of projects) {
    for(const k of p.lines)assert.ok(tracks[k]);
-   assert.ok(!illustration(p.id).includes('NaN'));
+   assert.match(illustration(p.id), /schematic/);assert.ok(!/NaN|undefined/.test(illustration(p.id)));
  }
  for (const [id,slides] of Object.entries(stories)){
   assert.ok(projects.some(p=>p.id===id));
@@ -100,6 +96,8 @@ function checkPreferences(blocked) {
  let api=boot();
  const check=(lang,theme)=>assert.deepEqual([html.lang,html.dataset.theme,html.style.colorScheme],[lang,theme,theme]);
  check('uk','dark');
+ api.toggleTheme();check('uk','light');
+ api.toggleTheme();check('uk','dark');assert.equal(api.choice.theme,'auto');
  navigator.languages=['DE-at','en-US'];listeners.languagechange();check('de','dark');
  dark.matches=false;listeners.change();check('de','light');
  api.set('theme','dark');api.set('language','uk');check('uk','dark');

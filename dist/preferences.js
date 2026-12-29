@@ -47,5 +47,10 @@ const preferences = (() => {
   window.addEventListener('storage', e => {
     if (!e.key || Object.keys(supported).some(name => key(name) === e.key)) restore();
   });
-  return {choice, set, browserLanguage, dark};
+  function toggleTheme() {
+    const next = root.dataset.theme === 'dark' ? 'light' : 'dark';
+    // Switching back to the device setting also restores automatic changes.
+    set('theme', next === (dark.matches ? 'dark' : 'light') ? 'auto' : next);
+  }
+  return {choice, set, browserLanguage, dark, toggleTheme};
 })();

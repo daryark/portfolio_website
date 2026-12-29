@@ -32,12 +32,15 @@ function bindPage() {
     if (dialog.open) route(pos);
   }
   function sync() {
-    for (const name of ['language','theme']) $(name).value = preferences.choice[name];
+    $('language').value = preferences.choice.language;
     $('localeCode').textContent = document.documentElement.lang.toUpperCase();
     $('language').options[0].textContent = 'Auto (' + preferences.browserLanguage().toUpperCase() + ')';
-    $('theme').options[0].textContent = 'Auto (' + tr(preferences.dark.matches ? 'Dark' : 'Light') + ')';
+    const dark = document.documentElement.dataset.theme === 'dark';
+    $('theme').setAttribute('aria-checked', String(dark));
+    $('theme').title = tr(dark ? 'Switch to light mode' : 'Switch to dark mode');
   }
-  for (const name of ['language','theme']) $(name).onchange = e => preferences.set(name, e.target.value);
+  $('language').onchange = e => preferences.set('language', e.target.value);
+  $('theme').onclick = preferences.toggleTheme;
   window.addEventListener('portfolio-language', translatePage);
   window.addEventListener('portfolio-preferences', sync);
   translatePage();

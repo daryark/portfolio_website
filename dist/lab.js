@@ -40,6 +40,12 @@ if(document.documentElement.classList.contains("lab"))(()=>{
    b.setAttribute('aria-pressed',String(btn===b));
    document.getElementById(b.getAttribute('aria-controls')).hidden=b!==btn;
   }));
+  if(document.documentElement.classList.contains('traces')){
+   q('.annotation').innerHTML='<path d="M12 0H43L68 25V68" fill="none" stroke="currentColor" stroke-width="1.7"/><circle cx="68" cy="68" r="4" fill="currentColor"/>';
+   const sensor=q('#featured .tracker');
+   if(sensor)bindTracker(sensor);
+   return;
+  }
   // In lab mode the interactive covers lead to the real demos.
   const art=id=>{
    const cover=q('#featured [href="#project/'+id+'"] .art');

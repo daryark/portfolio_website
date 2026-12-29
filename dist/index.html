@@ -1,27 +1,26 @@
 <!doctype html>
-<html lang="en" class="lab">
+<html lang="en" class="lab traces">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="Daria Yarkovska · C/C++ software engineer in Wolfsburg, Germany. Systems programming, networking and embedded projects.">
 <title>Daria Yarkovska · Software Engineer</title>
 <script src="preferences.js"></script>
+<script src="palettes.js"></script>
 <link rel="stylesheet" href="style.css">
 <script defer src="translations.js"></script>
 <script defer src="language.js"></script>
 <script defer src="collection.js"></script>
 <script defer src="content.js"></script>
+<script defer src="traces.js"></script>
 <script defer src="art.js"></script>
 <script defer src="app.js"></script>
 <script defer src="map.js"></script>
 <link rel="stylesheet" id="labStyle" href="lab.css">
-<script>
-if (new URLSearchParams(location.search).get("style") === "classic") {
-  document.getElementById("labStyle").disabled = true;
-  document.documentElement.classList.remove("lab");
-}
-</script>
+
 <link rel="stylesheet" href="preferences.css">
+<link rel="stylesheet" href="palettes.css">
+<link rel="stylesheet" href="traces.css">
 <script defer src="lab.js"></script>
 </head>
 <body>
@@ -29,14 +28,21 @@ if (new URLSearchParams(location.search).get("style") === "classic") {
 <div id="links"><a href="#work">Work</a><a href="#projects">Map</a><a href="#journey">Journey</a><a href="#about">About</a><a class="contact" href="#contact">Contact</a>
 </div>
 <div class="preferences">
+<div class="palettePicker">
+<button type="button" id="paletteButton" aria-label="Preview colors" aria-expanded="false" aria-controls="palettePanel"><i aria-hidden="true"></i></button>
+<div id="palettePanel" hidden role="group" aria-label="Preview colors">
+<button type="button" data-color="blue" aria-pressed="false"><i aria-hidden="true"></i>Basic blue / yellow</button>
+<button type="button" data-color="green" aria-pressed="false"><i aria-hidden="true"></i>Circuit green</button>
+</div>
+</div>
 <label><span id="localeCode" aria-hidden="true">EN</span>
 <select id="language" aria-label="Language">
 <option value="auto">Auto</option><option lang="en" value="en">English</option><option lang="de" value="de">Deutsch</option><option lang="uk" value="uk">Українська</option>
 </select></label>
-<label><svg viewBox="0 0 24 24" aria-hidden="true"><path class="moon" d="M20.8 13A9 9 0 0 1 11 3.2 9 9 0 1 0 20.8 13Z"/><g class="day"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M19 5l-1.5 1.5m-11 11L5 19"/></g></svg>
-<select id="theme" aria-label="Theme">
-<option value="auto">Auto</option><option value="light">Light</option><option value="dark">Dark</option>
-</select></label>
+<button type="button" id="theme" role="switch" aria-label="Dark mode" aria-checked="false">
+<span aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M19 5l-1.5 1.5m-11 11L5 19"/></svg>
+<svg viewBox="0 0 24 24"><path d="M20.8 13A9 9 0 0 1 11 3.2 9 9 0 1 0 20.8 13Z"/></svg></span>
+</button>
 </div>
 <button id="menu" aria-label="Menu" aria-expanded="false" aria-controls="links"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
 </nav></header>

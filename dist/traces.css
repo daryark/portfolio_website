@@ -1,0 +1,56 @@
+/* Private style study. Keep the existing layout and color controls. */
+:root.traces.traces[data-palette] {
+ --signal:var(--bright,#8fbdff);
+ --scope:var(--board,#101f36);
+ --trace:color-mix(in srgb,var(--blue) 25%,transparent);
+ --fine:color-mix(in srgb,var(--ink) 18%,var(--paper));
+ & .hero::before,& footer{background-image:none}
+ & .hero::before,& footer::before{
+   content:"";position:absolute;inset:0;pointer-events:none;background-color:var(--trace);
+   mask:url(routes.svg) no-repeat center / 100% 100%;
+ }
+ & .hero::before{inset:0 auto 0 -7%;width:61%;z-index:-1}
+ & footer{position:relative;isolation:isolate;overflow:hidden}
+ & footer::before{inset:-10% -12% -10% auto;width:58%;transform:rotate(180deg);z-index:-1}
+ & .portrait-shell,& .primary,& .contact,& .art,& .tile:hover .art{
+   box-shadow:none;border:1px solid var(--fine);border-radius:5px
+ }
+ & .portrait-shell{border-radius:7px;box-shadow:0 10px 32px #0618260c}
+ & .contact{background:none;color:var(--ink);border-color:var(--edge,#859ab4)}
+ & .contact:hover{color:var(--blue);border-color:currentColor}
+ & .primary{border-color:transparent}
+ & .primary:hover{color:white;background:color-mix(in srgb,var(--button,#184de5) 84%,black)}
+ & .primary:active{transform:translateY(1px)}
+ & .pointer{
+   color:var(--highlight);background:#101b28f5;box-shadow:none;padding:5px 9px;
+   transform:none;border-radius:3px;font:400 clamp(.73rem,1.05vw,.88rem)/1.25 var(--mono);
+   top:16%;right:7%;letter-spacing:0
+ }
+ & .annotation{color:#102235;top:calc(16% + 24px);right:1.75%;height:20%;width:18%}
+ & .annotation path{stroke:currentColor}
+ & .file-bar{border-color:var(--fine)}
+ & .file-bar button[aria-pressed=true]{box-shadow:inset 0 -2px 0 var(--blue)}
+ & .hero .specialty{background:none;letter-spacing:-.04em}
+ & h1{letter-spacing:-.063em;font-size:clamp(3.2rem,6.6vw,5.75rem)}
+ & h1 span{height:.075em;width:.37em;background:var(--highlight)}
+ & .hero .specialty{color:var(--ink);box-shadow:inset 0 -3px var(--highlight)}
+ &[data-theme=dark] .hero .specialty{color:var(--highlight);box-shadow:none}
+ &[data-theme=dark] .chip b:after{border-color:#0b1528}
+ & h2{letter-spacing:-.045em}
+ & h2::before{opacity:.68}
+ & .lined{border-top:1px solid var(--fine)}
+ & #life h3{font:700 1.48rem/1.16 Space,DM,sans-serif;letter-spacing:-.035em}
+ & .art{background:var(--scope)}
+ & .art .schematic,& #preview .schematic{filter:none;display:block;font-family:var(--mono)}
+ & .tile:hover .art{border-color:var(--blue)}
+ & .media-cue{font:400 .78rem var(--mono);border-radius:3px;bottom:9px;left:12px;padding:4px 8px}
+ & #preview .schematic{border-radius:5px}
+ & .file-bar button:hover{background:var(--panel,#e8efff);color:var(--blue)}
+}
+@media(max-width:670px){
+ :root.traces.traces[data-palette] .hero::before{width:110%;height:clamp(240px,78vw,470px);left:-5%}
+ :root.traces.traces[data-palette] h1{font-size:10vw}
+ :root.traces.traces[data-palette] .pointer{top:7%;right:7%;padding:3px 6px;font-size:.68rem}
+ :root.traces.traces[data-palette] .annotation{top:calc(7% + 18px);height:22%;right:2%}
+ :root.traces.traces[data-palette] footer::before{opacity:.36}
+}

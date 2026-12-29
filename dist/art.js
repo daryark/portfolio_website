@@ -1,5 +1,6 @@
 // Temporary cover diagrams, replaced by photos[id] without editing the layout.
 function illustration(id) {
+ if(typeof traceArt==="function" && document.documentElement.classList.contains("traces"))return traceArt(id);
  const blue='#0866c2',ink='#153760',mint='#088980',orange='#d96c29';
  let shape='', bg='#e2edfa';
  const seq=(n,fn)=>Array.from({length:n},(_,i)=>fn(i)).join('');
