@@ -1,4 +1,4 @@
-/* A reversible, opt-in design sketch for the existing portfolio. */
+/* Default portfolio design. Keep the programming jokes and code in English. */
 if(document.documentElement.classList.contains("lab"))(()=>{
  const setup=()=>{
   const q=selector=>document.querySelector(selector);
@@ -40,7 +40,6 @@ if(document.documentElement.classList.contains("lab"))(()=>{
    b.setAttribute('aria-pressed',String(btn===b));
    document.getElementById(b.getAttribute('aria-controls')).hidden=b!==btn;
   }));
-  q('footer .wrap').insertAdjacentHTML('beforeend','<a class="original" href="./index.html">View original design</a>');
   // In lab mode the interactive covers lead to the real demos.
   const art=id=>{
    const cover=q('#featured [href="#project/'+id+'"] .art');

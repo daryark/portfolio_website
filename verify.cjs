@@ -1,5 +1,19 @@
 const fs=require('node:fs'),vm=require('node:vm'),assert=require('node:assert/strict');
 const run=n=>fs.readFileSync('dist/'+n+'.js','utf8');
+// The main URL must show the same illustrations as links saved with ?style=lab.
+const index=fs.readFileSync('dist/index.html','utf8');
+assert.match(index, /<html[^>]*class="lab"/);
+assert.match(index, /<link[^>]*href="lab.css"/);
+assert.match(index, /<script defer src="lab.js"><\/script>/);
+const styleSwitch=index.match(/<script>([^<]*URLSearchParams[^<]*)<\/script>/)[1];
+for(const search of ['', '?style=lab', '?utm_source=cv', '?style=classic']){
+ const classes=new Set(['lab']), sheet={disabled:false};
+ const document={documentElement:{classList:{remove:k=>classes.delete(k)}},getElementById:()=>sheet};
+ vm.runInNewContext(styleSwitch,{URLSearchParams,location:{search},document});
+ assert.equal(classes.has('lab'),search!=='?style=classic');
+ assert.equal(sheet.disabled,!classes.has('lab'));
+}
+for(const joke of ['Hello, world!', 'valid pointer', 'I prefer volleyball.', 'just a bunch of ints', 'in sync?', 'follow the light!', 'daria.cpp'])assert.ok(run('lab').includes(joke),joke);
 const root={lang:'en',style:{},dataset:{}};
 const ctx={assert,fs,console,document:{documentElement:root},window:{addEventListener(){}}};
 vm.runInNewContext(run('translations')+'\n'+run('language'),ctx);

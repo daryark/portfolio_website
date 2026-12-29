@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" class="lab">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -14,13 +14,11 @@
 <script defer src="art.js"></script>
 <script defer src="app.js"></script>
 <script defer src="map.js"></script>
+<link rel="stylesheet" id="labStyle" href="lab.css">
 <script>
-if (new URLSearchParams(location.search).get("style") === "lab") {
-  const css = document.createElement('link');
-  css.rel = 'stylesheet';
-  css.href = 'lab.css';
-  document.head.append(css);
-  document.documentElement.classList.add("lab");
+if (new URLSearchParams(location.search).get("style") === "classic") {
+  document.getElementById("labStyle").disabled = true;
+  document.documentElement.classList.remove("lab");
 }
 </script>
 <link rel="stylesheet" href="preferences.css">

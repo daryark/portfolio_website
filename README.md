@@ -12,9 +12,9 @@ Open dist/index.html directly in a modern browser. No npm, build or API keys are
 
 Before public release, confirm the relative order and individual roles, review all team images and slides, and add an up-to-date CV and preferred public email if desired. Contact currently goes to LinkedIn.
 
-## Optional lab style
+## Default design
 
-Add `?style=lab` to the homepage address to load lab.css and lab.js. The usual address keeps the original style. The lab variant reuses the project data, gallery, filters, map and dialogs. Its playful illustrations apply only to the temporary covers on the homepage. Switch between the photo and the C++ bio under the portrait.
+The homepage and direct project links use the lab design, including the interactive tracker, the IRC conversation and the photo and C++ tabs. Existing `?style=lab` links still work. Add `?style=classic` only to preview the earlier layout.
 
 ## Language and appearance
 
