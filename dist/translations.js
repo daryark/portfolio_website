@@ -185,8 +185,8 @@ const translations = {
     "uk": "Самостійно · C і MiniLibX"
   },
   "Tech lead · Node.js & Socket.IO": {
-    "de": "Technische Leitung · Node.js & Socket.IO",
-    "uk": "Технічна лідерка · Node.js і Socket.IO"
+    "de": "Tech lead · Node.js & Socket.IO",
+    "uk": "Tech lead · Node.js & Socket.IO"
   },
   "Solo": {
     "de": "Einzelprojekt",
@@ -231,66 +231,6 @@ const translations = {
   "Projects": {
     "de": "Projekte",
     "uk": "Проєкти"
-  },
-  "Sensors": {
-    "de": "Sensoren",
-    "uk": "Датчики"
-  },
-  "Servos": {
-    "de": "Servomotoren",
-    "uk": "Сервоприводи"
-  },
-  "Threads": {
-    "de": "Threads",
-    "uk": "Потоки"
-  },
-  "Sockets": {
-    "de": "Sockets",
-    "uk": "Сокети"
-  },
-  "Microcontrollers": {
-    "de": "Mikrocontroller",
-    "uk": "Мікроконтролери"
-  },
-  "Assembly": {
-    "de": "Assembler",
-    "uk": "Асемблер"
-  },
-  "Systems programming": {
-    "de": "Systemprogrammierung",
-    "uk": "Системне програмування"
-  },
-  "Algorithms & data structures": {
-    "de": "Algorithmen und Datenstrukturen",
-    "uk": "Алгоритми й структури даних"
-  },
-  "Networking & communication": {
-    "de": "Netzwerke und Kommunikation",
-    "uk": "Мережі та зв’язок"
-  },
-  "Embedded & robotics": {
-    "de": "Embedded Systems und Robotik",
-    "uk": "Вбудовані системи й робототехніка"
-  },
-  "Backend & architecture": {
-    "de": "Backend und Architektur",
-    "uk": "Бекенд та архітектура"
-  },
-  "Frontend & UI": {
-    "de": "Frontend und UI",
-    "uk": "Фронтенд та інтерфейси"
-  },
-  "DevOps & infrastructure": {
-    "de": "DevOps und Infrastruktur",
-    "uk": "DevOps та інфраструктура"
-  },
-  "AI & data": {
-    "de": "KI und Daten",
-    "uk": "ШІ та дані"
-  },
-  "Computer graphics": {
-    "de": "Computergrafik",
-    "uk": "Комп’ютерна графіка"
   },
   "Early web": {
     "de": "Web-Einstieg",
@@ -342,7 +282,7 @@ const translations = {
   },
   "Backend in Ukraine": {
     "de": "Backend in der Ukraine",
-    "uk": "Бекенд в Україні"
+    "uk": "Backend в Україні"
   },
   "C++ modules 00–09": {
     "de": "C++-Module 00–09",
@@ -360,10 +300,6 @@ const translations = {
     "de": "Hannover · 2025",
     "uk": "Ганновер · 2025"
   },
-  "VW × Databricks · Berlin · 2026": {
-    "de": "VW × Databricks · Berlin · 2026",
-    "uk": "VW × Databricks · Берлін · 2026"
-  },
   "Profile view": {
     "de": "Profilansicht",
     "uk": "Вигляд профілю"
@@ -372,37 +308,13 @@ const translations = {
     "de": "Zum ursprünglichen Design",
     "uk": "Початковий дизайн"
   },
-  "Hello, world! I’m": {
-    "de": "Hallo, Welt! Ich bin",
-    "uk": "Привіт, світе! Я"
-  },
   "I started with websites and kept asking what happens underneath. At 42 Wolfsburg I co-built a shell and a chat server. Now I’m learning assembly and making robots follow light.": {
-    "de": "Ich habe mit Websites angefangen und wollte immer wissen, was dahinter passiert. Bei 42 Wolfsburg habe ich im Team eine Shell und einen Chatserver entwickelt. Jetzt lerne ich Assembler und bringe Robotern bei, dem Licht zu folgen.",
-    "uk": "Я починала із сайтів і постійно запитувала себе, як усе працює під капотом. У 42 Wolfsburg разом із командою розробила командну оболонку й чат-сервер. Зараз вивчаю асемблер і вчу роботів рухатися за світлом."
-  },
-  "valid pointer": {
-    "de": "gültiger Zeiger",
-    "uk": "валідний вказівник"
-  },
-  "follow the light!": {
-    "de": "folge dem Licht!",
-    "uk": "за світлом!"
-  },
-  "I prefer volleyball.": {
-    "de": "Lieber Volleyball.",
-    "uk": "Я за волейбол."
-  },
-  "just a bunch of ints": {
-    "de": "nur ein paar ints",
-    "uk": "просто купка int"
-  },
-  "in sync?": {
-    "de": "synchron?",
-    "uk": "синхронно?"
+    "de": "Ich habe mit Websites angefangen und wollte immer wissen, was dahinter passiert. Bei 42 Wolfsburg habe ich im Team eine Shell und einen Chatserver entwickelt. Jetzt lerne ich Assembly und bringe Robotern bei, dem Licht zu folgen.",
+    "uk": "Я починала із сайтів і постійно запитувала себе, як усе працює під капотом. У 42 Wolfsburg разом із командою розробила shell і chat server. Зараз вивчаю Assembly і вчу роботів рухатися за світлом."
   },
   "At 42 Wolfsburg I co-built a shell and a chat server. Now I’m exploring embedded systems and robotics. I like figuring out how things work down to the last bit, and sharing what I learn with my team.": {
     "de": "Bei 42 Wolfsburg habe ich im Team eine Shell und einen Chatserver entwickelt. Jetzt beschäftige ich mich mit eingebetteten Systemen und Robotik. Ich will bis aufs letzte Bit verstehen, wie etwas funktioniert, und teile mein Wissen gern mit meinem Team.",
-    "uk": "У 42 Wolfsburg разом із командою розробила командну оболонку й чат-сервер. Зараз вивчаю вбудовані системи та робототехніку. Люблю розбиратися, як усе працює, аж до останнього біта, й ділитися відкриттями з командою."
+    "uk": "У 42 Wolfsburg разом із командою розробила shell і chat server. Зараз вивчаю Embedded Systems і робототехніку. Люблю розбиратися, як усе працює, аж до останнього біта, й ділитися відкриттями з командою."
   },
   "There’s a point in a team project when everyone’s stuck and somebody finally asks the obvious question. I like being the person who asks it. I’m just as happy when a teammate spots something I’ve missed.": {
     "de": "Manchmal steckt das ganze Team fest, bis jemand die naheliegende Frage stellt. Die stelle ich gern. Genauso freue ich mich, wenn jemand im Team etwas entdeckt, das ich übersehen habe.",
@@ -437,8 +349,8 @@ const translations = {
     "uk": "Працюю над libasm"
   },
   "What does a C library function look like to the processor? I’m rewriting a few in x86-64 assembly as part of my advanced studies at 42.": {
-    "de": "Wie sieht eine C-Bibliotheksfunktion für den Prozessor aus? Im weiterführenden Programm bei 42 schreibe ich einige davon in x86-64-Assembler neu.",
-    "uk": "Як процесор бачить бібліотечну функцію C? У межах поглибленої програми 42 я переписую кілька таких функцій на асемблері x86-64."
+    "de": "Wie sieht eine C-Bibliotheksfunktion für den Prozessor aus? Im weiterführenden Programm bei 42 schreibe ich einige davon in x86-64 Assembly neu.",
+    "uk": "Як процесор бачить бібліотечну функцію C? У межах поглибленої програми 42 я переписую кілька таких функцій на x86-64 Assembly."
   },
   "Next up": {
     "de": "Als Nächstes",
@@ -470,7 +382,7 @@ const translations = {
   },
   "I went from piping commands between processes to connecting people through a chat server. For my final project, Tetra, I helped keep a multiplayer game in sync.": {
     "de": "Erst verband ich Prozesse über Pipes, dann Menschen über einen Chatserver. Im Abschlussprojekt Tetra half ich dabei, das Spiel für alle Beteiligten synchron zu halten.",
-    "uk": "Спочатку я з’єднувала процеси через канали, а потім людей через чат-сервер. У випускному проєкті Tetra допомагала синхронізувати гру для кількох учасників."
+    "uk": "Спочатку я з’єднувала процеси через pipes, а потім людей через chat server. У випускному проєкті Tetra допомагала синхронізувати гру для кількох учасників."
   },
   "Out of the classroom": {
     "de": "Außerhalb der Schule",
@@ -478,7 +390,7 @@ const translations = {
   },
   "I joined hackathons in agriculture, manufacturing and logistics. I also spent four months contributing to the Python backend of a speech translation startup.": {
     "de": "Ich nahm an Hackathons zu Landwirtschaft, Produktion und Logistik teil. Außerdem arbeitete ich vier Monate am Python-Backend eines Startups für Sprachübersetzung mit.",
-    "uk": "Брала участь у хакатонах із сільського господарства, виробництва й логістики. Також чотири місяці працювала над Python-бекендом у стартапі з перекладу усного мовлення."
+    "uk": "Брала участь у хакатонах із сільського господарства, виробництва й логістики. Також чотири місяці працювала над backend на Python у стартапі з перекладу усного мовлення."
   },
   "Closer to the hardware": {
     "de": "Näher an der Hardware",
@@ -510,7 +422,7 @@ const translations = {
   },
   "I worked on the React frontend and coordinated team tasks.": {
     "de": "Ich habe am React-Frontend gearbeitet und die Aufgaben im Team koordiniert.",
-    "uk": "Працювала над фронтендом на React і координувала завдання в команді."
+    "uk": "Працювала над React frontend і координувала завдання в команді."
   },
   "A shared view of personal income and expenses.": {
     "de": "Persönliche Einnahmen und Ausgaben auf einen Blick.",
@@ -518,7 +430,7 @@ const translations = {
   },
   "I gained my first backend experience in Ukraine.": {
     "de": "In der Ukraine habe ich meine ersten Erfahrungen in der Backend-Entwicklung gesammelt.",
-    "uk": "Свій перший досвід у бекенд-розробці я здобула в Україні."
+    "uk": "Свій перший досвід у backend-розробці я здобула в Україні."
   },
   "My first professional work on the server side of a web application.": {
     "de": "Meine erste berufliche Arbeit an der Serverseite einer Webanwendung.",
@@ -529,8 +441,8 @@ const translations = {
     "uk": "Вивчала C на щоденних вправах і взаємних перевірках коду."
   },
   "My first sustained practice with pointers and memory.": {
-    "de": "Meine erste intensive Arbeit mit Zeigern und Speicher.",
-    "uk": "Перша ґрунтовна практика з вказівниками й пам’яттю."
+    "de": "Meine erste intensive Arbeit mit Pointern und Speicher.",
+    "uk": "Перша серйозна практика з pointers і пам’яттю."
   },
   "I wrote my own library of string, memory and list functions.": {
     "de": "Ich habe eine eigene Bibliothek für Zeichenketten, Speicher und Listen geschrieben.",
@@ -589,16 +501,16 @@ const translations = {
     "uk": "Сортування зі строго обмеженим набором операцій."
   },
   "I co-developed a shell in C, working with processes, signals and file descriptors.": {
-    "de": "Ich habe im Team eine Shell in C entwickelt und dabei mit Prozessen, Signalen und Dateideskriptoren gearbeitet.",
-    "uk": "Разом із командою розробляла оболонку на C. Працювала з процесами, сигналами й файловими дескрипторами."
+    "de": "Ich habe im Team eine Shell in C entwickelt und dabei mit Prozessen, Signalen und File Descriptors gearbeitet.",
+    "uk": "Разом із командою розробляла shell на C. Працювала з процесами, сигналами та file descriptors."
   },
   "Run commands, pass output between processes and redirect it to files in a custom Unix shell.": {
-    "de": "Eine eigene Unix-Shell führt Befehle aus, leitet Ausgaben zwischen Prozessen weiter und schreibt sie in Dateien.",
-    "uk": "Власна оболонка Unix, яка виконує команди, передає виведення між процесами й перенаправляє його у файли."
+    "de": "Eine eigene Unix Shell führt Befehle aus, leitet Ausgaben zwischen Prozessen weiter und schreibt sie in Dateien.",
+    "uk": "Власна Unix shell, яка виконує команди, передає виведення між процесами й перенаправляє його у файли."
   },
   "I used threads, mutexes and a monitor to coordinate competing tasks.": {
-    "de": "Ich habe konkurrierende Aufgaben mit Threads, Mutexen und einem Überwachungsthread koordiniert.",
-    "uk": "Координувала паралельні завдання за допомогою потоків, м’ютексів і окремого потоку нагляду."
+    "de": "Ich habe konkurrierende Aufgaben mit Threads, Mutexes und einem Monitor Thread koordiniert.",
+    "uk": "Для координації завдань я використала threads, mutexes та окремий monitor thread."
   },
   "A simulation of threads competing for shared resources.": {
     "de": "Eine Simulation, in der Threads um gemeinsame Ressourcen konkurrieren.",
@@ -645,8 +557,8 @@ const translations = {
     "uk": "WordPress на власному сервері з окремими контейнерами для сервісів."
   },
   "I worked on the server’s non-blocking event loop and IRC commands, then tested them with HexChat and pytest.": {
-    "de": "Ich habe an der nicht blockierenden Ereignisschleife des Servers und an IRC-Befehlen gearbeitet und sie mit HexChat und pytest getestet.",
-    "uk": "Працювала над неблокувальним циклом обробки подій сервера й командами IRC, а потім тестувала їх за допомогою HexChat і pytest."
+    "de": "Ich habe am non-blocking Event Loop des Servers und an IRC-Befehlen gearbeitet und sie mit HexChat und pytest getestet.",
+    "uk": "Працювала над non-blocking event loop і командами IRC, а потім тестувала їх за допомогою HexChat і pytest."
   },
   "One C++ server handles multiple chat clients, channels and private messages.": {
     "de": "Ein C++-Server verwaltet mehrere Chatclients, Kanäle und private Nachrichten.",
@@ -661,8 +573,8 @@ const translations = {
     "uk": "Симулятор для перевірки вмикання й вимикання окремих секцій польового обприскувача."
   },
   "As tech lead, I helped design the backend and co-built the game engine, matchmaking and spectator mode.": {
-    "de": "Als technische Leiterin habe ich das Backend mitkonzipiert und die Spiel-Engine, die Spielersuche und den Zuschauermodus mitentwickelt.",
-    "uk": "Як технічна лідерка допомагала проєктувати бекенд і разом із командою розробляла ігровий рушій, підбір гравців і режим глядача."
+    "de": "Als Tech Lead habe ich das Backend mitkonzipiert und die Spiel-Engine, die Spielersuche und den Zuschauermodus mitentwickelt.",
+    "uk": "У ролі Tech Lead допомагала проєктувати backend і разом із командою розробляла ігровий рушій, підбір гравців і режим глядача."
   },
   "A multiplayer puzzle game where the server keeps every player and spectator in sync.": {
     "de": "Ein Multiplayer-Puzzlespiel, bei dem der Server alle Spieler und Zuschauer auf dem gleichen Stand hält.",
@@ -678,7 +590,7 @@ const translations = {
   },
   "I spent four months on the Python backend of a real-time speech translation prototype.": {
     "de": "Ich habe vier Monate am Python-Backend eines Prototyps für Sprachübersetzung in Echtzeit gearbeitet.",
-    "uk": "Чотири місяці працювала над Python-бекендом прототипу для перекладу мовлення в реальному часі."
+    "uk": "Чотири місяці працювала над backend на Python прототипу для перекладу мовлення в реальному часі."
   },
   "The prototype helps language learners find a missing word mid-conversation.": {
     "de": "Der Prototyp hilft beim Sprachenlernen, wenn mitten im Gespräch ein Wort fehlt.",
@@ -693,8 +605,8 @@ const translations = {
     "uk": "Панель показує, яких даних про вантаж бракує і хто може їх додати."
   },
   "I started by implementing string length in x86-64 assembly.": {
-    "de": "Zuerst habe ich die Berechnung der Zeichenkettenlänge in x86-64-Assembler umgesetzt.",
-    "uk": "Почала з реалізації обчислення довжини рядка на асемблері x86-64."
+    "de": "Zuerst habe ich die Berechnung der Zeichenkettenlänge in x86-64 Assembly umgesetzt.",
+    "uk": "Почала з реалізації обчислення довжини рядка на x86-64 Assembly."
   },
   "Rewriting familiar library functions closer to the processor.": {
     "de": "Vertraute Bibliotheksfunktionen auf Prozessorebene neu schreiben.",
@@ -705,8 +617,8 @@ const translations = {
     "uk": "Планую пройти Embedded Piscine у 42 Berlin."
   },
   "My next focus is bare-metal C, registers, timers and interrupts.": {
-    "de": "Als Nächstes beschäftige ich mich mit Bare-Metal-C, Registern, Timern und Interrupts.",
-    "uk": "Далі хочу зосередитися на C без операційної системи, регістрах, таймерах і перериваннях."
+    "de": "Als Nächstes beschäftige ich mich mit Bare-Metal C, Registern, Timern und Interrupts.",
+    "uk": "Далі хочу зосередитися на bare-metal C, регістрах, таймерах і перериваннях."
   },
   "I added independent height scaling, automatic rotation and a switch between isometric and orthographic views.": {
     "de": "Ich habe eine separate Höhenskalierung, automatische Drehung und einen Wechsel zwischen isometrischer und orthografischer Ansicht eingebaut.",
@@ -714,7 +626,7 @@ const translations = {
   },
   "The server uses poll to check which sockets are ready, so an idle client doesn’t hold up the others.": {
     "de": "Mit poll prüft der Server, welche Sockets bereit sind. So hält ein inaktiver Client die anderen nicht auf.",
-    "uk": "Через poll сервер перевіряє, які сокети готові до роботи, тож неактивний клієнт не затримує інших."
+    "uk": "Через poll сервер перевіряє, які sockets готові до роботи, тож неактивний клієнт не затримує інших."
   },
   "Players can enter quickplay, host a private room or watch a live match. Socket.IO carries inputs and server updates.": {
     "de": "Man kann direkt spielen, einen privaten Raum erstellen oder live zuschauen. Socket.IO überträgt Eingaben und Serveraktualisierungen.",
@@ -726,7 +638,7 @@ const translations = {
   },
   "A pipeline lets one program produce a list of files while the next filters it. The shell has to close the right file descriptors so neither program waits forever.": {
     "de": "In einer Pipeline kann ein Programm Dateien auflisten und das nächste die Liste filtern. Die Shell muss die richtigen Dateideskriptoren schließen, damit keines der Programme endlos wartet.",
-    "uk": "У конвеєрі одна програма може вивести список файлів, а наступна — його відфільтрувати. Оболонка має закрити потрібні файлові дескриптори, щоб жодна програма не чекала нескінченно."
+    "uk": "У pipeline одна програма може вивести список файлів, а наступна — його відфільтрувати. Shell має закрити потрібні file descriptors, щоб жодна програма не чекала нескінченно."
   },
   "I explored generic code in Array and iter, then compared how a sorting algorithm behaves with different containers in PmergeMe.": {
     "de": "Mit Array und iter habe ich generischen Code ausprobiert. In PmergeMe habe ich verglichen, wie sich ein Sortieralgorithmus mit verschiedenen Containern verhält.",
@@ -755,5 +667,89 @@ const translations = {
   "The prototype flags each error and assigns it to the person who can resolve it.": {
     "de": "Der Prototyp markiert jeden Fehler und weist ihn der Person zu, die ihn beheben kann.",
     "uk": "Прототип позначає кожну помилку й призначає її тому, хто може її виправити."
+  },
+  "I’m": {
+    "de": "Ich bin",
+    "uk": "Я"
+  },
+  "demos": {
+    "de": "Demos",
+    "uk": "демо"
+  },
+  "slides": {
+    "de": "Folien",
+    "uk": "слайди"
+  },
+  "Open full image in a new tab": {
+    "de": "Bild in voller Größe in einem neuen Tab öffnen",
+    "uk": "Відкрити повне зображення в новій вкладці"
+  },
+  "VW × Databricks · 2nd place · Berlin 2026": {
+    "de": "VW × Databricks · 2. Platz · Berlin 2026",
+    "uk": "VW × Databricks · 2-ге місце · Берлін 2026"
+  },
+  "The Machine Whisperer team gathered around a worktable at BCX.": {
+    "de": "Das Team von Machine Whisperer an einem Arbeitstisch beim BCX.",
+    "uk": "Команда Machine Whisperer за робочим столом на BCX."
+  },
+  "Team Pastiche on stage with the second-place certificate.": {
+    "de": "Team Pastiche auf der Bühne mit der Urkunde für den zweiten Platz.",
+    "uk": "Команда Pastiche на сцені з дипломом за друге місце."
+  },
+  "The two-axis light tracker on the workbench.": {
+    "de": "Der zweiachsige Lichttracker auf der Werkbank.",
+    "uk": "Двовісний трекер світла на робочому столі."
+  },
+  "A jump serve on an indoor volleyball court.": {
+    "de": "Ein Sprungaufschlag in der Volleyballhalle.",
+    "uk": "Подача в стрибку на волейбольному майданчику."
+  },
+  "The sensors, breadboard and wiring of the light tracker.": {
+    "de": "Sensoren, Steckbrett und Verkabelung des Lichttrackers.",
+    "uk": "Датчики, макетна плата й дроти трекера світла."
+  },
+  "A camping chair, a dog and a sunny patch of forest.": {
+    "de": "Ein Campingstuhl, ein Hund und ein sonniger Platz im Wald.",
+    "uk": "Складаний стілець, собака й сонячна галявина в лісі."
+  },
+  "Out in the woods": {
+    "de": "Draußen im Wald",
+    "uk": "У лісі"
+  },
+  "A camping chair, a patch of sun and a dog who’s very sure my hand belongs on their head.": {
+    "de": "Ein Campingstuhl, ein bisschen Sonne und ein Hund, der ganz genau weiß, wo meine Hand hingehört. Auf seinen Kopf.",
+    "uk": "Розкладний стілець, трохи сонця і пес, який точно знає, де має бути моя рука. На його голові."
+  },
+  "Move the light and the tracker turns to follow it. Two servos let it look up and down as well as left and right.": {
+    "de": "Der Tracker folgt dem Licht. Mit zwei Servos kann er sich nach oben und unten sowie nach links und rechts drehen.",
+    "uk": "Пересуваєш джерело світла — трекер повертається за ним. Два сервоприводи дають змогу дивитися вгору, вниз, ліворуч і праворуч."
+  },
+  "Turn the dial to change the LED brightness. The LCD shows the percentage as it changes.": {
+    "de": "Mit dem Drehregler ändere ich die Helligkeit der LED. Das LCD zeigt den aktuellen Prozentwert an.",
+    "uk": "Повертаю ручку регулятора й змінюю яскравість світлодіода. На LCD одразу видно значення у відсотках."
+  },
+  "A technician sees a fault on a robot arm and can start the assistant right from the alert.": {
+    "de": "Bei einer Störung am Roboterarm kann der Techniker den Assistenten direkt aus der Fehlermeldung starten.",
+    "uk": "Технік бачить повідомлення про несправність роботизованої руки й може відразу запустити помічника."
+  },
+  "Our proposed workflow takes a technician from an error code and a photo to a repair plan and a report.": {
+    "de": "Unser Konzept führt vom Fehlercode und einem Foto über den Reparaturplan bis zum Bericht.",
+    "uk": "За нашим задумом, на основі коду помилки та фото технік отримує план ремонту, а після виконання робіт — звіт."
+  },
+  "How the team connected a React and TypeScript interface to Amazon Bedrock AgentCore and MongoDB Atlas.": {
+    "de": "So hat das Team das React-Frontend in TypeScript mit Amazon Bedrock AgentCore und MongoDB Atlas verbunden.",
+    "uk": "Як команда поєднала інтерфейс на React і TypeScript з Amazon Bedrock AgentCore та MongoDB Atlas."
+  },
+  "The BCX awards in Hannover. Our team took third place.": {
+    "de": "Die Preisverleihung beim BCX in Hannover. Unser Team belegte den dritten Platz.",
+    "uk": "Нагородження на BCX у Ганновері. Наша команда посіла третє місце."
+  },
+  "One delivery, three records. The order, the transport update and the delivery note have to agree.": {
+    "de": "Eine Lieferung, drei Datensätze. Auftrag, Transportstatus und Lieferschein müssen zusammenpassen.",
+    "uk": "Одна доставка, три записи. Замовлення, статус перевезення й накладна мають узгоджуватися."
+  },
+  "Team Pastiche placed second in the Data Quality Cockpit challenge at the Volkswagen × Databricks hackathon.": {
+    "de": "Team Pastiche belegte bei der Data Quality Cockpit Challenge des Volkswagen × Databricks Hackathons den zweiten Platz.",
+    "uk": "Команда Pastiche посіла друге місце у завданні Data Quality Cockpit на хакатоні Volkswagen × Databricks."
   }
 };

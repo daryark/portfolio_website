@@ -23,3 +23,9 @@ Both designs start in Auto. The first supported browser language wins (English, 
 Review the German and Ukrainian drafts in dist/translations.js. Each entry uses the English text as its key, followed by German and Ukrainian. When editing English copy, update the matching key. Missing entries fall back to English. Translations ship with the page and work offline. Screenshots, slide artwork and source code stay in their original language.
 
 Run `node verify.cjs` to check the catalogue, map, language selection and themes.
+
+## Media and language conventions
+
+The public checkout uses illustrated covers and the existing public slides. Keep `includeMedia` in `dist/collection.js` false unless approved media is present in `dist/media/gallery/`. The optional gallery paths and captions are in `dist/content.js`. For video slides, use a caption, video path and WebP poster. The player loads on demand. New raw photos, videos and presentation files should stay outside the repository.
+
+Keep code, file names, technology labels, technical tracks and programming jokes in English. Use `translate="no"` for inline exceptions and translate the surrounding copy separately.

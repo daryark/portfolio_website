@@ -167,3 +167,30 @@ svg.floors a{cursor:pointer}
 .station svg{position:static;width:44px;height:44px;transform:translateY(-2px);display:block}
 .key .active{box-shadow:inset 0 0 0 2px #0d192a,inset 0 0 0 4px currentColor}
 @media(max-width:740px){#projects #legend{gap:2px 14px}#legend button{min-height:42px;font-size:.875rem}}
+
+/* The lab illustrations keep their handwritten notes clear of the media count. */
+.art{position:relative}
+.art .media-cue,.enlarge span{
+ display:inline-flex;align-items:center;gap:6px;position:absolute;left:12px;bottom:12px;
+ border:1px solid #ffffff50;background:#081729e8;color:#fff;border-radius:6px;
+ padding:6px 10px;font:600 .83rem/1.1 DM,Arial,sans-serif;pointer-events:none
+}
+.tile:hover .art .media-cue{transform:none}
+.art .media-cue span:first-child{font-size:.77rem}
+.enlarge{display:block;position:relative;cursor:zoom-in}
+.enlarge span{left:auto;right:8px;bottom:8px;font-size:1.2rem}
+#preview video{height:min(46dvh,520px);max-height:none;object-fit:contain;aspect-ratio:auto;background:#081321;border-radius:8px}
+#preview .enlarge img{aspect-ratio:auto;max-height:min(46dvh,520px);border-radius:5px}
+#hacks .tile[href="#project/twin"] img{object-position:center 25%}
+#featured .tile[href="#project/arduino"] img{object-position:center 41%}
+#life:has(img) .art img{aspect-ratio:4/5}
+#life:has(img) article:last-child .art img{aspect-ratio:3/2}
+@media(min-width:671px){
+ #life:has(img){grid-template-columns:1fr 1fr 1.6fr}
+ #life:has(img) article:last-child .art img{aspect-ratio:1.28}
+}
+@media(max-width:670px){
+ #life:has(img) .art img{aspect-ratio:1}
+ #life:has(img) article:first-child img{object-position:50% 65%}
+ #life:has(img) article:last-child img{aspect-ratio:3/2}
+}

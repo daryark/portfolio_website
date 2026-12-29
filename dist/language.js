@@ -15,7 +15,7 @@ function bindPage() {
   const walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
   while (walker.nextNode()) {
     const node = walker.currentNode;
-    if (!node.parentElement.closest('pre, #map, #details, #guide, #count, #filterButton, #localeCode')) {
+    if (!node.parentElement.closest('[translate=no], pre, code, svg, #map, #details, #guide, #count, #filterButton, #localeCode')) {
       bind(node, 'nodeValue');
     }
   }

@@ -29,5 +29,5 @@ function illustration(id) {
   let n=id==='people'?5:8;
   shape=seq(n,i=>{let x=96+i*33,y=84+i*26;return path('M0 '+y+'H'+x+'l56 -56H'+(x+135)+'l65 65H640',[blue,ink,mint,orange][i%4],4)+dot(x+92,y-56,11,ink)+dot(x+92,y-56,6,'white')});
  }
- return '<svg viewBox="0 0 640 360" aria-hidden="true" style="background:'+bg+'">'+shape+'</svg>';
+ return '<svg viewBox="0 0 640 360" translate="no" lang="en" aria-hidden="true" style="background:'+bg+'">'+shape+'</svg>';
 }

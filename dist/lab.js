@@ -3,7 +3,7 @@ if(document.documentElement.classList.contains("lab"))(()=>{
  const setup=()=>{
   const q=selector=>document.querySelector(selector);
   q('.brand').innerHTML='<span class="chip" aria-hidden="true"><b></b></span><span class="handle">daryark</span>';
-  q('.hello').textContent='Hello, world! I’m';
+  q('.hello').innerHTML='<span translate="no" lang="en">Hello, world!</span> <span>I’m</span>';
   q('h1 span').setAttribute('aria-hidden','true');
   q('#intro').textContent='I started with websites and kept asking what happens underneath. At 42 Wolfsburg I co-built a shell and a chat server. Now I’m learning assembly and making robots follow light.';
   const image=q('.portrait');
@@ -11,12 +11,12 @@ if(document.documentElement.classList.contains("lab"))(()=>{
   box.className='portrait-shell';
   image.replaceWith(box);
   box.innerHTML=`<div class="image-plane">
-   <div id="photo"><span class="pointer" aria-hidden="true">valid pointer</span>
+   <div id="photo"><span class="pointer" translate="no" lang="en" aria-hidden="true">valid pointer</span>
     <svg class="annotation" viewBox="0 0 84 80" aria-hidden="true">
      <path d="M22 4 Q78 1 72 69 M59 56 L72 72 L81 54" fill="none" stroke="#122444" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
     </svg>
    </div>
-   <div id="source" hidden><pre><em>// daria.cpp</em>
+   <div id="source" hidden><pre translate="no" lang="en"><em>// daria.cpp</em>
 <b>struct</b> Developer {
   <b>const char</b> *name, *focus, *offDuty;
 };
@@ -31,8 +31,8 @@ if(document.documentElement.classList.contains("lab"))(()=>{
 <em>// Yep, a valid pointer.</em></pre></div>
   </div>
   <div class="file-bar" role="group" aria-label="Profile view">
-   <button type="button" aria-controls="photo" aria-pressed="true"><span aria-hidden="true">[ ]</span>daria.webp</button>
-   <button type="button" aria-controls="source" aria-pressed="false"><span aria-hidden="true">&lt;/&gt;</span>daria.cpp</button>
+   <button type="button" translate="no" aria-controls="photo" aria-pressed="true"><span aria-hidden="true">[ ]</span>daria.webp</button>
+   <button type="button" translate="no" aria-controls="source" aria-pressed="false"><span aria-hidden="true">&lt;/&gt;</span>daria.cpp</button>
   </div>`;
   q('#photo').prepend(image);
   const buttons=box.querySelectorAll('button');
@@ -41,7 +41,7 @@ if(document.documentElement.classList.contains("lab"))(()=>{
    document.getElementById(b.getAttribute('aria-controls')).hidden=b!==btn;
   }));
   q('footer .wrap').insertAdjacentHTML('beforeend','<a class="original" href="./index.html">View original design</a>');
-  // Only provisional art is enhanced. Real project photographs always win.
+  // In lab mode the interactive covers lead to the real demos.
   const art=id=>{
    const cover=q('#featured [href="#project/'+id+'"] .art');
    return cover?.querySelector('svg')?cover:null;
@@ -52,11 +52,11 @@ if(document.documentElement.classList.contains("lab"))(()=>{
   if(art('tetra'))blocks(art('tetra'));
  };
  const seq=(n,fn)=>Array.from({length:n},(_,i)=>fn(i)).join('');
- const panel=(bg,title,body)=>`<svg viewBox="0 0 640 360" aria-hidden="true" style="background:${bg}">
+ const panel=(bg,title,body)=>`<svg viewBox="0 0 640 360" translate="no" lang="en" aria-hidden="true" style="background:${bg}">
  <path d="M20 24h14m-7 -7v14 M606 24h14m-7 -7v14 M20 335h14m-7 -7v14 M606 335h14m-7 -7v14" stroke="#132448" opacity=".58" stroke-width="2"/>
  <text x="50" y="33" font-size="18" fill="#132448">${title}</text>${body}</svg>`;
  function tracker(el){
-  el.innerHTML=panel('#cff3e9','light_tracker.ino',`
+  el.querySelector('svg').outerHTML=panel('#cff3e9','light_tracker.ino',`
    <defs><pattern id="boardgrid" width="21" height="21" patternUnits="userSpaceOnUse"><circle cx="10" cy="10" r="1" fill="#38a797" opacity=".48"/></pattern></defs>
    <path d="M0 50H640V360H0Z" fill="url(#boardgrid)"/>
    <ellipse cx="329" cy="306" rx="120" ry="12" fill="#9ad7c9"/>
@@ -98,7 +98,7 @@ if(document.documentElement.classList.contains("lab"))(()=>{
   el.onpointerleave=()=>look(501,90);
  }
  function chat(el){
-  el.innerHTML=panel('#dedfff','ft_irc.cpp',`
+  el.querySelector('svg').outerHTML=panel('#dedfff','ft_irc.cpp',`
    <rect x="79" y="71" width="500" height="233" rx="13" fill="#a2abe9" stroke="#142549" stroke-width="3"/>
    <rect x="70" y="62" width="500" height="233" rx="13" fill="#132448" stroke="#142549" stroke-width="3"/>
    <path d="M70 105V75Q70 62 83 62H557Q570 62 570 75V105Z" fill="#fff" stroke="#142549" stroke-width="3"/>

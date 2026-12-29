@@ -8,7 +8,7 @@ const instructions={
 };
 const tech=p=>[...new Set(p.tools.map(t=>['TypeScript','React','Node.js','Redux','Socket.IO'].includes(t)?'JavaScript':t))];
 function checkboxes(title,key,items){
- return '<fieldset><legend>'+title+'</legend>'+items.map(([value,name])=>'<label><input type="checkbox" name="'+key+'" value="'+value+'">'+name+'</label>').join('')+'</fieldset>';
+ return '<fieldset><legend>'+title+'</legend>'+items.map(([value,name])=>'<label><input type="checkbox" name="'+key+'" value="'+value+'">'+(['tech','line'].includes(key)?'<span translate="no" lang="en">'+name+'</span>':name)+'</label>').join('')+'</fieldset>';
 }
 const tools=[...new Set(projects.flatMap(tech))];
 $('filters').innerHTML=checkboxes('Technology','tech',tools.map(t=>[t,t]))+
@@ -41,7 +41,7 @@ function setMode(m){
  $('statusKey').hidden=!['floors','tracks'].includes(m);
  filter();
 }
-$('legend').innerHTML=Object.entries(tracks).map(([k,[n,c]])=>'<button data-k="'+k+'" style="--wire:'+c+'">'+n+'</button>').join('');
+$('legend').innerHTML=Object.entries(tracks).map(([k,[n,c]])=>'<button translate="no" lang="en" data-k="'+k+'" style="--wire:'+c+'">'+n+'</button>').join('');
 $('legend').onclick=e=>{
  const b=e.target.closest('button');
  if(!b)return;
@@ -69,7 +69,7 @@ function trackView(){
  const width=100/cols;
  // On narrow screens preserve the two-row snake at a readable width.
  const trackWidth=Math.max(map.clientWidth,cols*94);
- let html='<div class="track" style="--wire:'+color+'"><h3>'+tr(title)+'</h3><div class="track-scroll"><div style="width:'+trackWidth+'px">';
+ let html='<div class="track" style="--wire:'+color+'"><h3 translate="no" lang="en">'+title+'</h3><div class="track-scroll"><div style="width:'+trackWidth+'px">';
  const total=list.length<=capacity?1:2;
  for(let row=0;row<total;row++){
   const group=list.slice(row*cols,(row+1)*cols);

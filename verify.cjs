@@ -3,7 +3,7 @@ const run=n=>fs.readFileSync('dist/'+n+'.js','utf8');
 const root={lang:'en',style:{},dataset:{}};
 const ctx={assert,fs,console,document:{documentElement:root},window:{addEventListener(){}}};
 vm.runInNewContext(run('translations')+'\n'+run('language'),ctx);
-vm.runInNewContext(run('content')+'\n'+run('art')+'\n'+run('map').split('function checkboxes')[0].replace("const map=$('map');","const map={clientWidth:1024};")+'\n'+run('map').split('const dim=')[1].split('function render')[0].replace(/^/,'const dim=')+`
+vm.runInNewContext(run('collection')+'\n'+run('content')+'\n'+run('art')+'\n'+run('map').split('function checkboxes')[0].replace("const map=$('map');","const map={clientWidth:1024};")+'\n'+run('map').split('const dim=')[1].split('function render')[0].replace(/^/,'const dim=')+`
  const matches=new Set(projects);
  const values=()=>[];
  assert.equal(new Set(projects.map(p=>p.id)).size,projects.length);
@@ -13,14 +13,27 @@ vm.runInNewContext(run('content')+'\n'+run('art')+'\n'+run('map').split('functio
  }
  for (const [id,slides] of Object.entries(stories)){
   assert.ok(projects.some(p=>p.id===id));
-  for (const [caption,img] of slides)if(img)assert.ok(fs.existsSync('dist/'+img));
+  for (const [caption,img,poster] of slides){
+   for(const file of [img,poster])if(file)assert.ok(fs.existsSync('dist/'+file),file);
+   if(img?.endsWith('.mp4'))assert.ok(poster);
+  }
  }
  const required=[intro,about,...life.flatMap(x=>x.slice(1)),...updates.flat(),...journey.flatMap(x=>x.slice(1)),
   ...Object.values(notes),...Object.values(stories).flat().map(x=>x[0]),...projects.flatMap(p=>[p.summary,p.role]),
-  ...Object.values(instructions),...Object.values(tracks).map(x=>x[0]),...Object.values(eventInfo)];
+  ...Object.values(instructions),...Object.values(mediaAlt),...Object.values(eventInfo),'I’m','Open full image in a new tab','slides','demos'];
  for(const text of required)for(const locale of ['de','uk'])assert.ok(translations[text]?.[locale],text);
+ for(const file of Object.values(photos))assert.ok(fs.existsSync('dist/'+file),file);
+ if(includeMedia){
+   assert.equal(stories.arduino.length,2);
+   assert.equal(stories.bcx.length,4);
+   assert.equal(stories.twin.length,4);
+ }else{
+   assert.ok(!JSON.stringify({photos,stories}).includes('media/gallery/'));
+ }
  for(const lang of ['en','de','uk']){
  document.documentElement.lang=lang;
+ for(const t of ['Hello, world!', 'valid pointer','I prefer volleyball.','just a bunch of ints','in sync?','follow the light!',
+    ...projects.flatMap(p=>p.tools),...Object.values(tracks).map(t=>t[0])])assert.equal(tr(t),t);
  for(const w of [288,350,600,820,1100]){
    map.clientWidth=w;
    const floors=drawFloors(),tracks2d=trackView();

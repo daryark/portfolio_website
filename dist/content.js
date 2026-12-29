@@ -57,7 +57,7 @@ const projects=[
  ['asm','libasm',1,'s','Assembly NASM C','Solo','I started by implementing string length in x86-64 assembly.','Rewriting familiar library functions closer to the processor.','libasm','active'],
  ['embedded','Embedded Piscine',2,'es','C Microcontrollers','Planned','I plan to attend the Embedded Piscine at 42 Berlin.','My next focus is bare-metal C, registers, timers and interrupts.',null,'planned','Embedded']
 ].map(([id,name,floor,lines,tools,format,role,summary,repo,status,short],order)=>({id,name,floor,lines,tools:tools?tools.split(' '):[],format,role,summary,repo,status:status||'done',short:short||name,order}));
-const eventInfo={agri:"Hannover · 2025",bcx:"BCX · 3rd place · Hannover 2026",twin:"VW × Databricks · Berlin · 2026"};
+const eventInfo={agri:"Hannover · 2025",bcx:"BCX · 3rd place · Hannover 2026",twin:"VW × Databricks · 2nd place · Berlin 2026"};
 // Add one or two real media files, or leave an empty slot for an illustration.
 // Each item is [description, local path]. MP4 and WebM files play on demand.
 const stories={
@@ -75,3 +75,38 @@ const notes={
  push:"The program prints its moves. That makes it possible to measure how much work a sorting strategy needs.",
  asm:"I started with ft_strlen and followed the processor’s flags to understand when a conditional jump is taken."
 };
+
+// Hand-picked media. A third entry on a video slide supplies its poster.
+const mediaAlt = {};
+if (includeMedia) {
+ const gallery = name => 'media/gallery/' + name;
+ Object.assign(photos, {
+  bcx: gallery('workshop.webp'), twin: gallery('pastiche.webp'),
+  arduino: gallery('tracker.webp'), volley: gallery('court.webp'),
+  maker: gallery('tracker.webp'), camp: gallery('camp.webp')
+ });
+ Object.assign(mediaAlt, {
+  bcx: 'The Machine Whisperer team gathered around a worktable at BCX.',
+  twin: 'Team Pastiche on stage with the second-place certificate.',
+  arduino: 'The two-axis light tracker on the workbench.',
+  volley: 'A jump serve on an indoor volleyball court.',
+  maker: 'The sensors, breadboard and wiring of the light tracker.',
+  camp: 'A camping chair, a dog and a sunny patch of forest.'
+ });
+ life[2] = ['camp','Out in the woods','A camping chair, a patch of sun and a dog who’s very sure my hand belongs on their head.'];
+ stories.arduino = [
+  ['Move the light and the tracker turns to follow it. Two servos let it look up and down as well as left and right.',gallery('tracker.mp4'),gallery('tracker.webp')],
+  ['Turn the dial to change the LED brightness. The LCD shows the percentage as it changes.',gallery('lcd.mp4'),gallery('lcd.webp')]
+ ];
+ stories.bcx = [
+  ['A technician sees a fault on a robot arm and can start the assistant right from the alert.',gallery('prototype.webp')],
+  ['Our proposed workflow takes a technician from an error code and a photo to a repair plan and a report.',gallery('workflow.webp')],
+  ['How the team connected a React and TypeScript interface to Amazon Bedrock AgentCore and MongoDB Atlas.',gallery('architecture.webp')],
+  ['The BCX awards in Hannover. Our team took third place.',gallery('winners.webp')]
+ ];
+ stories.twin = [
+  ['One delivery, three records. The order, the transport update and the delivery note have to agree.',gallery('shipment.webp')],
+  ...stories.twin,
+  ['Team Pastiche placed second in the Data Quality Cockpit challenge at the Volkswagen × Databricks hackathon.',gallery('pastiche.webp')]
+ ];
+}
