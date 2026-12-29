@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Daria Yarkovska · C/C++ software engineer in Wolfsburg, Germany. Systems programming, networking and embedded projects.">
+<title>Daria Yarkovska · Software Engineer</title>
+<script src="preferences.js"></script>
+<link rel="stylesheet" href="style.css">
+<script defer src="translations.js"></script>
+<script defer src="language.js"></script>
+<script defer src="content.js"></script>
+<script defer src="art.js"></script>
+<script defer src="app.js"></script>
+<script defer src="map.js"></script>
+<script>
+if (new URLSearchParams(location.search).get("style") === "lab") {
+  const css = document.createElement('link');
+  css.rel = 'stylesheet';
+  css.href = 'lab.css';
+  document.head.append(css);
+  document.documentElement.classList.add("lab");
+}
+</script>
+<link rel="stylesheet" href="preferences.css">
+<script defer src="lab.js"></script>
+</head>
+<body>
+<header><nav class="wrap"><a class="brand" href="#home" aria-label="Daria Yarkovska home">DY<i></i></a>
+<div id="links"><a href="#work">Work</a><a href="#projects">Map</a><a href="#journey">Journey</a><a href="#about">About</a><a class="contact" href="#contact">Contact</a>
+</div>
+<div class="preferences">
+<label><span id="localeCode" aria-hidden="true">EN</span>
+<select id="language" aria-label="Language">
+<option value="auto">Auto</option><option lang="en" value="en">English</option><option lang="de" value="de">Deutsch</option><option lang="uk" value="uk">Українська</option>
+</select></label>
+<label><svg viewBox="0 0 24 24" aria-hidden="true"><path class="moon" d="M20.8 13A9 9 0 0 1 11 3.2 9 9 0 1 0 20.8 13Z"/><g class="day"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M19 5l-1.5 1.5m-11 11L5 19"/></g></svg>
+<select id="theme" aria-label="Theme">
+<option value="auto">Auto</option><option value="light">Light</option><option value="dark">Dark</option>
+</select></label>
+</div>
+<button id="menu" aria-label="Menu" aria-expanded="false" aria-controls="links"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+</nav></header>
+<main id="home">
+<div class="hero wrap">
+<img class="portrait" src="media/portrait.webp" alt="Daria smiling behind her laptop" width="800" height="800">
+<div class="bio"><div class="hello">Hi, I’m</div>
+<h1>Daria <br>Yarkovska<span>.</span></h1>
+<p class="specialty">C/C++ Software Engineer</p><p id="intro"></p>
+<div class="actions"><a class="primary" href="#work">Explore my work</a><a href="https://github.com/daryark">GitHub</a><a href="https://www.linkedin.com/in/daria-yarkovska/">LinkedIn</a></div>
+</div></div>
+<section class="wrap lined" id="work">
+<div class="heading"><h2>Selected work</h2><a href="#gallery">All projects</a></div>
+<div class="features" id="featured"></div>
+</section>
+<section class="wrap lined" id="events">
+<h2>Hackathons</h2>
+<p class="lead">A field sprayer, a factory breakdown and a truck arriving with missing paperwork. Three problems I got to tackle with teams in Hannover and Berlin.</p>
+<div class="events" id="hacks"></div>
+</section>
+<section id="projects">
+<div class="wrap">
+<div class="heading"><h2>Project explorer</h2><button class="outline" aria-expanded="false" aria-controls="filters" id="filterButton">Filters</button></div>
+<div class="toolbar" id="modes">
+<button data-view="floors">3D floors</button><button data-view="tracks">2D tracks</button><button data-view="timeline">Journey</button><button data-view="gallery">Gallery</button>
+</div>
+<div hidden id="filters"></div>
+<div class="heading guide"><p id="guide"></p><span id="count" role="status"></span></div>
+<div class="key" id="legend"></div>
+<div id="map"></div>
+
+<div class="key" id="statusKey"><span><i></i>Completed</span><span><i class="active"></i>In progress</span><span><i class="planned"></i>Planned</span></div>
+</div></section>
+<section class="wrap" id="journey"><div class="columns"><h2>How I got here</h2><div id="steps"></div></div></section>
+<section class="wrap lined" id="about">
+<h2>Beyond the code</h2><p class="lead" id="aboutText"></p><div class="events" id="life"></div>
+</section>
+<section class="wrap lined" id="now"><div class="columns"><h2>Now &amp; next</h2><div id="update"></div></div></section>
+</main>
+<footer id="contact"><div class="wrap">
+<small>Wolfsburg · Open to relocation within Germany</small>
+<h2>Let’s get in touch<span>.</span></h2>
+<p>I'm looking for a junior C/C++ or embedded software engineering role in Germany.</p>
+<div class="actions"><a class="primary" href="https://www.linkedin.com/in/daria-yarkovska/">Contact on LinkedIn</a><a href="https://github.com/daryark">GitHub</a><a href="#home">Back to top</a></div>
+</div></footer>
+<dialog id="details" aria-labelledby="name">
+<div class="heading"><small id="meta"></small><button aria-label="Close preview" id="close">×</button></div>
+<h2 id="name"></h2><p id="outcome"></p><p id="role"></p>
+<div id="preview"></div>
+<div id="caption" aria-live="polite"></div>
+<div class="heading" id="slideActions"><button id="prev">Previous</button><span id="page"></span><button id="next">Next</button></div>
+<div class="heading"><span id="badges"></span><a id="repo">View on GitHub</a></div>
+</dialog>
+</body></html>

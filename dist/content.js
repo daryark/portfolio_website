@@ -1,0 +1,77 @@
+// Home page copy. Paths in photos override the illustrated placeholders, e.g. arduino: "media/robot.webp".
+const photos = {twin:'media/pg6.webp'};
+const intro = "At 42 Wolfsburg I co-built a shell and a chat server. Now I’m exploring embedded systems and robotics. I like figuring out how things work down to the last bit, and sharing what I learn with my team.";
+const about = "There’s a point in a team project when everyone’s stuck and somebody finally asks the obvious question. I like being the person who asks it. I’m just as happy when a teammate spots something I’ve missed.";
+const life = [
+ ["volley","On the court","I’ve played volleyball for about ten years. My favourite part is turning a difficult save into a chance for a teammate to attack."],
+ ["maker","At the makerspace","I like getting away from the screen to solder or try a 3D print. With a light tracker, I can see exactly what my code does just by moving a lamp."],
+ ["people","With a new team","I’ll travel to another city to spend a weekend building something with people I’ve just met. That’s half the appeal of a hackathon for me."]
+];
+const updates = [
+ ["Working on libasm","What does a C library function look like to the processor? I’m rewriting a few in x86-64 assembly as part of my advanced studies at 42."],
+ ["Next up","I plan to join the Embedded Piscine at 42 Berlin to work directly with microcontroller registers, timers and interrupts."]
+];
+const journey = [
+ ["2022–23","From management to software","I started with JavaScript and React at GoIT. Working on Wallet gave me my first taste of building an interface as a team."],
+ ["42 Wolfsburg","What happens underneath?","At 42 I started over in C. I wrote my own library functions, then used them to turn a grid of numbers into a landscape I could rotate."],
+ ["2024–26","Connecting the pieces","I went from piping commands between processes to connecting people through a chat server. For my final project, Tetra, I helped keep a multiplayer game in sync."],
+ ["2025–26","Out of the classroom","I joined hackathons in agriculture, manufacturing and logistics. I also spent four months contributing to the Python backend of a speech translation startup."],
+ ["Now","Closer to the hardware","I finished the 42 core curriculum in July 2026. I’m now studying network and systems architecture and looking for a junior C/C++ or embedded role in Germany."]
+];
+const tracks={
+ s:["Systems programming","#63adff"],a:["Algorithms & data structures","#ba9afa"],n:["Networking & communication","#56dab1"],
+ e:["Embedded & robotics","#ffae6c"],b:["Backend & architecture","#60dcea"],u:["Frontend & UI","#ff99cb"],
+ d:["DevOps & infrastructure","#ffd967"],i:["AI & data","#ff817f"],g:["Computer graphics","#eef4ff"]
+};
+const floors=["Early web","42 Wolfsburg","Personal projects","Hackathons","Work & startups"];
+const featured=['arduino','irc','fdf','tetra'];
+const hacks=['agri','bcx','twin'];
+// Ordered by first work, then planned items. Reorder here when dates are confirmed.
+// id, title, floor, track keys, tools, format, contribution, outcome, public repo, status, short name
+const projects=[
+ ['web','First websites',0,'u','HTML CSS','Solo','I built responsive pages during my first web course.','Layouts that adapt from phone to desktop.','goit-markup-hw-08'],
+ ['phone','Phonebook',0,'u','JavaScript React','Solo','I built forms and contact filtering with React.','A small contact manager for adding and finding people.','goit-react-hw-08-phonebook'],
+ ['wallet','Wallet',0,'ub','JavaScript React Redux','Team','I worked on the React frontend and coordinated team tasks.','A shared view of personal income and expenses.','Wallet'],
+ ['ukraine','Backend in Ukraine',4,'b','','Work','I gained my first backend experience in Ukraine.','My first professional work on the server side of a web application.',null,null,'Backend'],
+ ['piscine','42 Piscine',1,'sa','C Shell','Solo','I learned C through daily exercises and peer review.','My first sustained practice with pointers and memory.','42-piscine'],
+ ['libft','Libft',1,'sa','C','Solo','I wrote my own library of string, memory and list functions.','Reusable building blocks for later C projects.','libft'],
+ ['printf','ft_printf',1,'s','C','Solo','I implemented formatted output using variable arguments.','A function that formats values as readable text.','ft_printf'],
+ ['gnl','get_next_line',1,'sa','C','Solo','I managed buffered reads and kept unfinished lines between calls.','Read a file one line at a time.','get_next_line',null,'GNL'],
+ ['born','Born2beroot',1,'sd','Linux Shell','Solo','I set up and administered a Linux virtual machine.','A server with user policies and monitoring.',null,null,'Born2beroot'],
+ ['fdf','FdF',1,'ga','C MiniLibX','Solo','I built the viewer from scratch in C, including the map parser, line drawing and interactive camera controls.','A wireframe terrain viewer with two projections and rotation around all three axes.','FdF'],
+ ['mini','Minitalk',1,'sn','C Unix','Solo','I encoded messages in Unix signals.','Two processes exchange text one bit at a time.','minitalk'],
+ ['push','push_swap',1,'a','C','Solo','I used two stacks and a small set of moves to sort numbers.','Sorting with a strict limit on the operations available.','push_swap'],
+ ['shell','Minishell',1,'s','C Unix','Team','I co-developed a shell in C, working with processes, signals and file descriptors.','Run commands, pass output between processes and redirect it to files in a custom Unix shell.','minishell'],
+ ['philo','Philosophers',1,'sa','C Threads','Solo','I used threads, mutexes and a monitor to coordinate competing tasks.','A simulation of threads competing for shared resources.','philosophers',null,'Philo'],
+ ['cube','cub3D',1,'g','C MiniLibX','Team','I supported the team by testing the game and fixing bugs.','A team-built 3D maze viewed from a player’s perspective.'],
+ ['cpp','C++ modules 00–09',1,'sa','C++ STL','Solo','I completed ten modules on classes, memory, templates and algorithms.','A collection of exercises from object lifetimes to sorting.','cpp_modules',null,'C++ 00–09'],
+ ['arduino','Arduino experiments',2,'ea','C++ Arduino Sensors Servos','Solo','I wired photoresistors to an Arduino and wrote the control logic for two servo motors.','A two-axis tracker that turns towards a moving light source.','arduino',null,'Arduino'],
+ ['net','NetPractice',1,'n','TCP/IP','Solo','I configured routes and subnets to connect simulated hosts.','A set of small networks that can reach each other.','net_practice',null,'NetPractice'],
+ ['docker','Inception',1,'dn','Docker Linux Nginx MariaDB','Solo','I configured the services and connected them through Docker Compose.','A self-hosted WordPress stack split across containers.','Inception'],
+ ['irc','ft_irc',1,'nsb','C++ TCP/IP Sockets','Team','I worked on the server’s non-blocking event loop and IRC commands, then tested them with HexChat and pytest.','One C++ server handles multiple chat clients, channels and private messages.','ft_irc'],
+ ['agri','AGRITECHNICA',3,'en','C++ Modbus','Team','I worked on Modbus communication between the sprayer simulation and the controller.','A simulator for testing how a field sprayer switches individual sections on and off.','agritechnika_bosch',null,'AGRITECHNICA'],
+ ['tetra','Tetra · ft_transcendence',1,'bnu','JavaScript TypeScript Node.js Socket.IO React Docker','Team','As tech lead, I helped design the backend and co-built the game engine, matchmaking and spectator mode.','A multiplayer puzzle game where the server keeps every player and spectator in sync.','ft_transcendence',null,'Tetra'],
+ ['bcx','Machine Whisperer',3,'i','','Team','I wrote the project documentation and helped pitch our prototype. We placed third.','An AI assistant that finds troubleshooting steps in machine manuals.','CodingWoolfs_BCX26',null,'BCX 26'],
+ ['coco','COCO',4,'bi','Python','Team','I spent four months on the Python backend of a real-time speech translation prototype.','The prototype helps language learners find a missing word mid-conversation.'],
+ ['twin','TrueTwin',3,'iu','','Team','I worked with team Pastiche on a logistics prototype at the Volkswagen × Databricks hackathon.','A dashboard that flags missing shipment data and shows who can fix it.'],
+ ['asm','libasm',1,'s','Assembly NASM C','Solo','I started by implementing string length in x86-64 assembly.','Rewriting familiar library functions closer to the processor.','libasm','active'],
+ ['embedded','Embedded Piscine',2,'es','C Microcontrollers','Planned','I plan to attend the Embedded Piscine at 42 Berlin.','My next focus is bare-metal C, registers, timers and interrupts.',null,'planned','Embedded']
+].map(([id,name,floor,lines,tools,format,role,summary,repo,status,short],order)=>({id,name,floor,lines,tools:tools?tools.split(' '):[],format,role,summary,repo,status:status||'done',short:short||name,order}));
+const eventInfo={agri:"Hannover · 2025",bcx:"BCX · 3rd place · Hannover 2026",twin:"VW × Databricks · Berlin · 2026"};
+// Add one or two real media files, or leave an empty slot for an illustration.
+// Each item is [description, local path]. MP4 and WebM files play on demand.
+const stories={
+ fdf:[["The terrain viewer running on a sample height map.","media/fdf.png"]],
+ twin:[["Shipment records at a glance.","media/pg6.webp"],["The prototype flags each error and assigns it to the person who can resolve it.","media/pg9.webp"]]
+};
+const notes={
+ fdf:"I added independent height scaling, automatic rotation and a switch between isometric and orthographic views.",
+ irc:"The server uses poll to check which sockets are ready, so an idle client doesn’t hold up the others.",
+ tetra:"Players can enter quickplay, host a private room or watch a live match. Socket.IO carries inputs and server updates.",
+ arduino:"I started with a single servo, then added a second axis so the tracker could follow changes in height as well as direction.",
+ shell:"A pipeline lets one program produce a list of files while the next filters it. The shell has to close the right file descriptors so neither program waits forever.",
+ cpp:"I explored generic code in Array and iter, then compared how a sorting algorithm behaves with different containers in PmergeMe.",
+ docker:"NGINX receives requests, WordPress runs the application and MariaDB stores the data. Each runs in a separate container.",
+ push:"The program prints its moves. That makes it possible to measure how much work a sorting strategy needs.",
+ asm:"I started with ft_strlen and followed the processor’s flags to understand when a conditional jump is taken."
+};
